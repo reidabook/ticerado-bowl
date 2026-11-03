@@ -61,7 +61,7 @@
     "id": "7",
     "name": "The Flutes",
     "abbrev": "FLUT",
-    "manager": "Daniel",
+    "manager": "Dan",
     "logo": "https://g.espncdn.com/s/ffllm/logos/CatsAndDogs/cats_dogs-6.svg",
     "wins": 2,
     "losses": 1,
@@ -6844,7 +6844,7 @@
   "dek": "The Flutes host Eamonn's Cookery as the league's top-rated team, while Nick and Paul meet in a 2-1 vs. 2-1 tussle and Tex tries to escape 0-3 against the league's other juggernaut.",
   "preview_headline": "Juggernauts, Jitters, and Jefferson",
   "preview_intro": [
-   "Three weeks in, the standings are a traffic jam: eight teams sit at 2-1, and the all-play numbers say only a couple of them deserve it. Daniel and Andy both sit at 30-6 all-play, well clear of everyone else, and both are a bit unlucky to be merely 2-1. Meanwhile Joe and Alex are collecting wins with scoring that looks a lot more ordinary.",
+   "Three weeks in, the standings are a traffic jam: eight teams sit at 2-1, and the all-play numbers say only a couple of them deserve it. Dan and Andy both sit at 30-6 all-play, well clear of everyone else, and both are a bit unlucky to be merely 2-1. Meanwhile Joe and Alex are collecting wins with scoring that looks a lot more ordinary.",
    "Week 4 has real pressure points. Nick and Paul meet with matching records, Tex tries to get off 0-3 against Andy's projected 118.75, and Medvene limps in with Achane on IR and a projection of 88.18. Here's how the slate looks."
   ],
   "game_of_week": {
@@ -6856,7 +6856,7 @@
    {
     "home_id": "7",
     "away_id": "18",
-    "blurb": "Daniel's Flutes are projected at 122.79 against Eamonn's 115.31, a closer gap than their averages would suggest. The Flutes lead the power rankings and are coming off a league-high 172.2. Eamonn is 1-2 and needs a bounce-back after last week's 84.3, which included the Drake Maye decision. Neither team lists an injured starter."
+    "blurb": "Dan's Flutes are projected at 122.79 against Eamonn's 115.31, a closer gap than their averages would suggest. The Flutes lead the power rankings and are coming off a league-high 172.2. Eamonn is 1-2 and needs a bounce-back after last week's 84.3, which included the Drake Maye decision. Neither team lists an injured starter."
    },
    {
     "home_id": "9",
@@ -6891,17 +6891,17 @@
   ],
   "power": "The Flutes and Giggle Island tie at the top with 30-6 all-play records and averages of 142.7 and 138.3, and neither has a 3-0 record to show for it. Tex is the unluckiest at 0-3 with a -0.8 luck score, while Joe (+0.8) and Alex (+0.7) are the luckiest, sitting 2-1 with all-play records at or under .500. Medvene has the league's worst all-play at 6-30 and an 86.57 average.",
   "injury_spotlight": "Medvene's Training Room is a mess. De'Von Achane is on IR and still in the starting lineup with a projected zero, which is a lineup slot doing nothing. Justin Jefferson is questionable but projected at 15.62, and Nico Collins (questionable, 12.02 projected) sits on the bench along with day-to-day Josh Jacobs. Jayden Daniels is also on IR, questionable. That helps explain the 88.18 projection against Alex's 114.32, and he needs some roster surgery.",
-  "playoffs": "It's way too early to take this seriously, and a lot can change, but the six-team line currently holds Daniel, Andy, Paul, Greg, Reid and Nick, all 2-1. Alex and Joe are knocking at 2-1 too. Ian, Eamonn, George and Medvene are long shots at 1-2, and Tex at 0-3 needs a miracle. With so many teams at 2-1, tiebreakers on points will matter, so the scoring leaders are in better shape than the record alone suggests.",
+  "playoffs": "It's way too early to take this seriously, and a lot can change, but the six-team line currently holds Dan, Andy, Paul, Greg, Reid and Nick, all 2-1. Alex and Joe are knocking at 2-1 too. Ian, Eamonn, George and Medvene are long shots at 1-2, and Tex at 0-3 needs a miracle. With so many teams at 2-1, tiebreakers on points will matter, so the scoring leaders are in better shape than the record alone suggests.",
   "recap_headline": "Flutes Fly High",
   "recap": [
-   "Daniel's Flutes posted the week's high of 172.2, with Bijan Robinson scoring 35.0, and beat George by 73.7 for the biggest blowout. Andy hit 144.4 behind Brock Purdy's 33.6, and Paul reached 141.6 with 30.2 from Jaxon Smith-Njigba. Reid's Jahmyr Gibbs scored 37.5, the best individual score of the week.",
+   "Dan's Flutes posted the week's high of 172.2, with Bijan Robinson scoring 35.0, and beat George by 73.7 for the biggest blowout. Andy hit 144.4 behind Brock Purdy's 33.6, and Paul reached 141.6 with 30.2 from Jaxon Smith-Njigba. Reid's Jahmyr Gibbs scored 37.5, the best individual score of the week.",
    "At the other end, Medvene bottomed out at 65.9. Tex lost to The Median by 1.1 points, and Joe scored 105.3 and still lost to Greg's 129.1. Eamonn left Tyler Shough's 26.2 on the bench and started Drake Maye's 2.6."
   ],
   "results": [
    {
     "home_id": "21",
     "away_id": "7",
-    "blurb": "Daniel's 172.2 crushed George's 98.5 by 73.7, with Bijan Robinson posting 35.0. Trevor Lawrence's 21.8 was the best George could offer."
+    "blurb": "Dan's 172.2 crushed George's 98.5 by 73.7, with Bijan Robinson posting 35.0. Trevor Lawrence's 21.8 was the best George could offer."
    },
    {
     "home_id": "11",
@@ -6937,7 +6937,7 @@
   "teams": [
    {
     "team_id": "7",
-    "blurb": "2-1 with 428.1 points, the league's highest, and a 3-0 record against the median. Daniel is the top power-ranked team and arguably the best team going."
+    "blurb": "2-1 with 428.1 points, the league's highest, and a 3-0 record against the median. Dan is the top power-ranked team and arguably the best team going."
    },
    {
     "team_id": "17",
@@ -6991,7 +6991,7 @@
   "awards": [
    {
     "key": "top_dog",
-    "quip": "Daniel's 172.2 was the week-high and takes the weekly payout."
+    "quip": "Dan's 172.2 was the week-high and takes the weekly payout."
    },
    {
     "key": "basement",
@@ -6999,7 +6999,7 @@
    },
    {
     "key": "blowout",
-    "quip": "Daniel beat George by 73.7 points in the week's biggest blowout."
+    "quip": "Dan beat George by 73.7 points in the week's biggest blowout."
    },
    {
     "key": "nail_biter",
@@ -7023,7 +7023,7 @@
    }
   ],
   "round_up": [
-   "The league has a clear top tier: Daniel and Andy each have 30-6 all-play records, Paul is next at 23-13, and everyone else is bunched behind. Records don't show it yet, but the scoring does.",
+   "The league has a clear top tier: Dan and Andy each have 30-6 all-play records, Paul is next at 23-13, and everyone else is bunched behind. Records don't show it yet, but the scoring does.",
    "Luck is spread unevenly. Tex is 0-3 with a 9-27 all-play mark and a one-point loss to The Median, while Joe and Alex are 2-1 with below-average all-play numbers. Expect some of that to even out.",
    "Injury watch: Medvene is the headline with Achane on IR and Jefferson questionable. Ian, George, Joe and Reid also have questionable starters, so check Sunday inactives.",
    "What to watch: Nick vs. Paul is the marquee game, Tex gets Andy, and Reid vs. Joe is basically a coin flip. Greg gets The Median, which is about as friendly a matchup as this league offers."

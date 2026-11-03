@@ -7,7 +7,7 @@
   "reg_season_weeks": 14,
   "playoff_teams": 6,
   "fake_team_id": "22",
-  "generated_at": "2026-11-03T07:29",
+  "generated_at": "2026-11-03T07:34",
   "teams": {
    "1": {
     "id": "1",
@@ -61,7 +61,7 @@
     "id": "7",
     "name": "The Flutes",
     "abbrev": "FLUT",
-    "manager": "Daniel",
+    "manager": "Dan",
     "logo": "https://g.espncdn.com/s/ffllm/logos/CatsAndDogs/cats_dogs-6.svg",
     "wins": 5,
     "losses": 3,
@@ -15359,11 +15359,11 @@
   ]
  },
  "copy": {
-  "dek": "Paul's juggernaut visits George's lucky Baby Dolls, Daniel tries to win with a QB who is OUT, and Nick gets a date with The Median. Week 9 is a good one.",
+  "dek": "Paul's juggernaut visits George's lucky Baby Dolls, Dan's Lamar is OUT, and Nick gets a date with The Median. Week 9 is a good one.",
   "preview_headline": "Giants, Dolls, and Missing Quarterbacks",
   "preview_intro": [
    "Week 9 opens with a league that has sorted itself into a few groups. Paul, Nick and Reid sit at 6-2. A deep pack of 5-3 teams is breathing down their necks. At the bottom, Tex is 1-7 and still looking for a reason to open the app. Paul is the loudest story. His 185.0 last week was the high for the week, and his 139.24 scoring average is miles clear of everyone else.",
-   "The week's biggest mismatch is on the other side of the Flutes-Kimballs game. Daniel's Lamar Jackson is OUT and slotted at a projected zero, which leaves a 68.87 projection against Greg's 105.6. Elsewhere, Joe's Bonkers are the projected favorite in a 3-5 vs 4-4 swing game, and Nick draws The Median, the only opponent in the league that never has a bad week. Here's how it all shakes out."
+   "The week's biggest mismatch is on the other side of the Flutes-Kimballs game. Dan's Lamar Jackson is OUT this week, which leaves a 68.87 projection against Greg's 105.6. Elsewhere, Joe's Bonkers are the projected favorite in a 3-5 vs 4-4 swing game, and Nick draws The Median, the only opponent in the league that never has a bad week. Here's how it all shakes out."
   ],
   "game_of_week": {
    "home_id": "21",
@@ -15379,7 +15379,7 @@
    {
     "home_id": "1",
     "away_id": "7",
-    "blurb": "Both teams are 5-3, but only one has a quarterback. Daniel's Lamar Jackson is OUT and projected at 0, dragging the Flutes to 68.87 against Greg's 105.6. Greg has Jakobi Meyers QUESTIONABLE, which hardly matters with a 37-point cushion."
+    "blurb": "Both teams are 5-3, but only one has a quarterback. Dan's Lamar Jackson is OUT and projected at 0, dragging the Flutes to 68.87 against Greg's 105.6. Greg has Jakobi Meyers QUESTIONABLE, which hardly matters with a 37-point cushion."
    },
    {
     "home_id": "13",
@@ -15408,8 +15408,8 @@
    }
   ],
   "power": "Paul tops the power rankings by a mile at 75-21 all-play and a 139.24 average, with Nick and Andy behind him. George is the luckiest team in the league (+1.5): 5-3 with an all-play mark of 42-54 and a ninth-place ranking. Tex is the unluckiest (-1.8), a 1-7 team with a better all-play record (33-63) than that, with Joe next at -1.2.",
-  "injury_spotlight": "Welcome to the Training Room, Daniel. Lamar Jackson is OUT and is still sitting in the QB slot with a projection of 0.0, which is why the Flutes project at just 68.87 against Greg. The cruel part is that the fix may be on his own bench: Matthew Stafford (QUESTIONABLE) projects at 19.48, and Jeremiyah Love (RB, QUESTIONABLE, 8.52) is also waiting. Deebo Samuel Sr. (QUESTIONABLE) is on IR at 10.19. If Daniel doesn't fix the QB slot, Greg gets a free win.",
-  "playoffs": "Way too early to take this seriously, but the early standings read like this: Paul, Nick and Reid (all 6-2) lead the pack, followed by Andy, Greg and Daniel at 5-3. George (5-3) and Costa (4-4) are knocking on the door. Joe, Eamonn and Medvene (3-5), Ian (2-6) and Tex (1-7) are the long shots. Six weeks of the season are behind us and eight remain, so a lot can change.",
+  "injury_spotlight": "Welcome to the Training Room, Dan. Lamar Jackson is OUT this week, which is why the Flutes project at just 68.87 against Greg. The fix is on his own bench: Matthew Stafford (QUESTIONABLE) projects at 19.48, and Jeremiyah Love (RB, QUESTIONABLE, 8.52) is also waiting. Deebo Samuel Sr. (QUESTIONABLE) is on IR at 10.19. Once Stafford slots in, this one gets a lot closer.",
+  "playoffs": "Way too early to take this seriously, but the early standings read like this: Paul, Nick and Reid (all 6-2) lead the pack, followed by Andy, Greg and Dan at 5-3. George (5-3) and Costa (4-4) are knocking on the door. Joe, Eamonn and Medvene (3-5), Ian (2-6) and Tex (1-7) are the long shots. Eight weeks of the season are behind us, so a lot can change.",
   "recap_headline": "Paul Goes Nuclear",
   "recap": [
    "Paul's 185.0 was the week high, with Tee Higgins hitting 34.0 on a 13.0 projection, and it was good for an 85.0-point beating of Andy, who scored 100.0 and was never in it. The week's other star was Joe Burrow, who dropped 47.6 for Reid in a 126.9-96.1 win over Ian.",
@@ -15419,7 +15419,7 @@
    {
     "home_id": "7",
     "away_id": "13",
-    "blurb": "Costa's Love Bomb beat the Flutes 115.5-92.1, with Michael Wilson posting 24.0 while QUESTIONABLE. Tyler Allgeier scored 36.5 for Daniel and it still wasn't enough."
+    "blurb": "Costa's Love Bomb beat the Flutes 115.5-92.1, with Michael Wilson posting 24.0 while QUESTIONABLE. Tyler Allgeier scored 36.5 for Dan and it still wasn't enough."
    },
    {
     "home_id": "1",
@@ -15475,7 +15475,7 @@
    },
    {
     "team_id": "7",
-    "blurb": "Daniel is 5-3 but has dropped steadily from 172.2 in Week 3 to 92.1 last week. Now his QB is OUT."
+    "blurb": "Dan is 5-3 but has dropped steadily from 172.2 in Week 3 to 92.1 last week. Now his QB is OUT."
    },
    {
     "team_id": "21",
@@ -15541,9 +15541,9 @@
    }
   ],
   "round_up": [
-   "The league has settled into tiers. Paul is the clear class of the field, with a 75-21 all-play record. Nick and Reid are legitimate 6-2 teams, while Andy, Greg and Daniel are all 5-3 and ranked below where their records suggest they should be.",
-   "The luck columns tell the story. George has gotten the most from the schedule and Tex has gotten the least. Joe has the third-best average in the league and a 3-5 record, so he may be the most frustrating team in the group chat.",
-   "In Week 9, watch Daniel's quarterback situation, since a questionable Stafford on the bench is the whole ballgame. Watch Paul's trip to George, and see whether Nick can beat The Median. Tex and Ian are still searching for wins before the weeks run out."
+   "The league has settled into tiers. Paul is the clear class of the field, with a 75-21 all-play record. Nick and Reid are legitimate 6-2 teams, while Andy, Greg and Dan are all 5-3 and ranked below where their records suggest they should be.",
+   "The luck columns tell the story. George has gotten the most from the schedule and Tex has gotten the least. Joe is averaging 113.6 with a 3-5 record, so he may be the most frustrating team in the group chat.",
+   "In Week 9, watch Dan's quarterback situation, since a questionable Stafford on the bench is the whole ballgame. Watch Paul's trip to George, and see whether Nick can beat The Median. Tex and Ian are still searching for wins before the weeks run out."
   ]
  },
  "spotlight_pin": null
