@@ -22258,7 +22258,7 @@
   "playoffs": "Six teams make it, and right now the field is Andy (9-3), Paul, Greg and Reid (all 8-4), plus Dan and George clinging to the last two spots at 7-5. Costa and Nick are next at 6-6. Both are projected favorites this week, while Dan and George are both projected underdogs, so the last two spots could be up for grabs heading into Week 14. Medvene and Tex (5-7) are long shots, Joe and Eamonn (4-8) need a lot of help, and Ian (3-9) is mainly playing spoiler, though he showed last week how much damage that can do.",
   "recap_headline": "Ian Wakes Up Angry",
   "recap": [
-   "Ian scored 51.8 in Week 10, then put up a week-high 179.5 in Week 12, with DeVonta Smith scoring 43.5 against a 10.93 projection. Nick was the victim: he scored 152.2, the second-best total of the week, and lost anyway, extending his losing streak to four. Costa also had a big week, beating George by 61.9.",
+   "Ian scored 51.8 in Week 10, then put up a week-high 179.5 in Week 12, with DeVonta Smith scoring 43.5 against a 10.93 projection. Nick was the victim: he scored 152.2, the third-best total of the week, and lost anyway, extending his losing streak to four. Costa also had a big week, beating George by 61.9.",
    "At the other end, Tex beat Eamonn 76.8 to 71.7 in a game neither of them will want to rewatch. Reid got 48.5 from Jahmyr Gibbs and still lost to Medvene, whose flex Rhamondre Stevenson scored 41.0. Andy left 29.0 points on his bench and still won, which pretty much sums up his season."
   ],
   "results": [
@@ -22295,7 +22295,7 @@
    {
     "home_id": "9",
     "away_id": "14",
-    "blurb": "Ian beat Nick 179.5 to 152.2, behind DeVonta Smith's 43.5. Caleb Williams scored 29.2 for Nick, who lost with a score that would have beaten every other team that week."
+    "blurb": "Ian beat Nick 179.5 to 152.2, behind DeVonta Smith's 43.5. Caleb Williams scored 29.2 for Nick, who lost with a score that would have beaten every other team that week except Costa."
    }
   ],
   "teams": [
@@ -22325,7 +22325,7 @@
    },
    {
     "team_id": "13",
-    "blurb": "Costa is 6-6, but his 171.0 last week was the second-highest score anyone has posted all season. He's got a favorable matchup and real momentum."
+    "blurb": "Costa is 6-6, but his 171.0 last week was the fifth-highest score anyone has posted all season. He's got a favorable matchup and real momentum."
    },
    {
     "team_id": "14",
@@ -22349,13 +22349,13 @@
    },
    {
     "team_id": "9",
-    "blurb": "Ian is 3-9, but he owns the season's high (179.5) and another 168.8. When his team shows up, nobody wants to play it."
+    "blurb": "Ian is 3-9, but he owns the season's third-highest score (179.5) and another 168.8. When his team shows up, nobody wants to play it."
    }
   ],
   "awards": [
    {
     "key": "top_dog",
-    "quip": "Ian put up a week-high 179.5 and takes the weekly payout. Three weeks ago he scored 51.8."
+    "quip": "Ian put up a week-high 179.5 and takes the weekly payout. Two weeks ago he scored 51.8."
    },
    {
     "key": "basement",
@@ -22375,7 +22375,7 @@
    },
    {
     "key": "heartbreaker",
-    "quip": "Nick scored 152.2, the second-best total of the week, and lost because Ian picked this week to have his best game."
+    "quip": "Nick scored 152.2, the third-best total of the week, and lost because Ian picked this week to have his best game."
    },
    {
     "key": "mvp",
