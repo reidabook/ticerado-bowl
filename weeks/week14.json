@@ -7,7 +7,7 @@
   "reg_season_weeks": 14,
   "playoff_teams": 6,
   "fake_team_id": "22",
-  "generated_at": "2026-12-08T16:21",
+  "generated_at": "2026-12-08T16:24",
   "teams": {
    "1": {
     "id": "1",
@@ -22,7 +22,7 @@
     "pa": 1440.1,
     "standing": 3,
     "streak": "L1",
-    "playoff_pct": 99.3,
+    "playoff_pct": 99.52499999999999,
     "is_fake": false
    },
    "4": {
@@ -38,7 +38,7 @@
     "pa": 1305.2,
     "standing": 9,
     "streak": "W5",
-    "playoff_pct": 0.025,
+    "playoff_pct": 0.0,
     "is_fake": false
    },
    "6": {
@@ -70,7 +70,7 @@
     "pa": 1401.5,
     "standing": 5,
     "streak": "W2",
-    "playoff_pct": 98.32499999999999,
+    "playoff_pct": 98.05,
     "is_fake": false
    },
    "9": {
@@ -118,7 +118,7 @@
     "pa": 1369.6,
     "standing": 4,
     "streak": "L2",
-    "playoff_pct": 99.15,
+    "playoff_pct": 99.2,
     "is_fake": false
    },
    "13": {
@@ -134,7 +134,7 @@
     "pa": 1467.7,
     "standing": 6,
     "streak": "W2",
-    "playoff_pct": 62.949999999999996,
+    "playoff_pct": 62.45,
     "is_fake": false
    },
    "14": {
@@ -150,7 +150,7 @@
     "pa": 1564.4,
     "standing": 8,
     "streak": "L5",
-    "playoff_pct": 0.8,
+    "playoff_pct": 0.8250000000000001,
     "is_fake": false
    },
    "17": {
@@ -163,7 +163,7 @@
     "losses": 3,
     "ties": 0,
     "pf": 1633.7,
-    "pa": 1327.2,
+    "pa": 1412.1,
     "standing": 1,
     "streak": "W5",
     "playoff_pct": 100.0,
@@ -214,7 +214,7 @@
     "pa": 1536.5,
     "standing": 7,
     "streak": "L2",
-    "playoff_pct": 39.45,
+    "playoff_pct": 39.95,
     "is_fake": false
    },
    "22": {
@@ -226,7 +226,7 @@
     "wins": 4,
     "losses": 9,
     "ties": 0,
-    "pf": 1308.7,
+    "pf": 1393.6,
     "pa": 1700.6,
     "standing": 13,
     "streak": "L3",
@@ -20740,7 +20740,7 @@
     {
      "home": {
       "team_id": "22",
-      "score": 12.5,
+      "score": 97.4,
       "projected": 18.19,
       "top_starter": {
        "name": "Charlie Smyth",
