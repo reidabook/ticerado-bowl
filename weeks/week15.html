@@ -1,0 +1,1304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 15 · Road to the Ticerado Bowl</title>
+<meta name="description" content=" — The schedule for the next slate hasn&#39;t posted, so we&#39;re stuck guessing, but the board is clear: Andy and Paul sit on top, and six teams are holding playoff spots.">
+<meta property="og:title" content="Week 15: ">
+<meta property="og:description" content="The schedule for the next slate hasn&#39;t posted, so we&#39;re stuck guessing, but the board is clear: Andy and Paul sit on top, and six teams are holding playoff spots.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f8f5ee; --surface: #fffdf8; --ink: #161514; --muted: #6b665d; --rule: #d8d2c4;
+  --accent: #9b1c1c; --win: #1f5f3a; --loss: #9b1c1c; --bar: #cfc6b3;
+  --serif: "Newsreader", Georgia, serif; --sans: "Inter", system-ui, sans-serif; --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #141312; --surface: #1c1b19; --ink: #efebe3; --muted: #9d978b; --rule: #37342f;
+          --accent: #e0605a; --win: #6fc28f; --loss: #e0605a; --bar: #4a463f; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 var(--sans); }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+.kicker { font: 700 11px/1.4 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 6px; }
+.meta { font: 500 11px/1.4 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+h1, h2, h3 { font-family: var(--serif); font-weight: 800; letter-spacing: -.035em; line-height: .95; margin: 0; }
+header.masthead { padding-top: 48px; padding-bottom: 24px; }
+header.masthead h1 { font-size: clamp(64px, 16vw, 120px); }
+.dek { font-size: 17px; color: var(--muted); max-width: 32em; margin: 18px 0 20px; }
+.asof { display: inline-flex; gap: 8px; align-items: center; border-top: 1px solid var(--rule); padding-top: 10px; }
+.asof::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+
+nav.tabs { position: sticky; top: 0; z-index: 5; background: var(--bg); border-top: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink); }
+nav.tabs .wrap { display: flex; overflow-x: auto; scrollbar-width: none; }
+nav.tabs a { flex: 1 0 auto; text-align: center; padding: 13px 14px 11px; font: 600 14px var(--sans); color: var(--muted);
+  text-decoration: none; border-bottom: 3px solid transparent; }
+nav.tabs a[aria-current="page"] { color: var(--accent); border-bottom-color: var(--accent); }
+
+section.tab { padding: 28px 0 56px; scroll-margin-top: 52px; }
+.js section.tab:not(.active) { display: none; }
+.lede h2 { font-size: clamp(44px, 11vw, 76px); margin: 4px 0 18px; }
+.lede p { font-size: 17px; margin: 0 0 14px; }
+.section-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+  border-bottom: 1px solid var(--rule); padding-bottom: 8px; margin: 44px 0 16px; }
+.section-head h3 { font-size: 28px; }
+
+.cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); }
+.card { background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; padding: 16px; min-width: 0; }
+.match .side { display: grid; grid-template-columns: 28px minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 4px 0; }
+.match .side .nm { min-width: 0; }
+.match .side .team { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; }
+.match .side .mgr { font-size: 12px; color: var(--muted); }
+.match .side .pts { font: 700 20px var(--mono); }
+.match .side.lost { opacity: .55; }
+.match .side.won .pts { color: var(--win); }
+.match .top { font-size: 12px; color: var(--muted); margin: 0; }
+.match .blurb { border-top: 1px dashed var(--rule); margin: 10px 0 0; padding-top: 10px; font-size: 14.5px; }
+.logo { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; background: var(--rule); display: block; }
+.logo.ph { display: grid; place-items: center; font: 700 10px var(--mono); color: var(--muted); }
+.median-tag { font: 700 10px var(--mono); letter-spacing: .1em; color: var(--accent); }
+
+.team-card header { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: 12px; align-items: center; }
+.team-card .logo { width: 44px; height: 44px; }
+.team-card h3 { font-size: 22px; line-height: 1.05; overflow-wrap: anywhere; }
+.team-card .rec { font: 700 18px var(--mono); text-align: right; }
+.team-card .rec small { display: block; font: 500 10px var(--mono); color: var(--muted); letter-spacing: .08em; }
+.spark { display: flex; align-items: flex-end; gap: 4px; height: 44px; margin: 14px 0 6px; }
+.spark span { flex: 1; background: var(--bar); border-radius: 2px 2px 0 0; min-height: 2px; position: relative; }
+.spark span.w { background: var(--win); } .spark span.l { background: var(--loss); opacity: .7; }
+.team-card p { font-size: 14.5px; margin: 8px 0 0; }
+.team-card .stats { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+
+.table-wrap { overflow-x: auto; border: 1px solid var(--rule); background: var(--surface); border-radius: 4px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { padding: 10px 10px; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--rule); }
+th { font: 700 10px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+td.tm, th.tm { text-align: left; }
+td.tm { max-width: 220px; overflow: hidden; text-overflow: ellipsis; }
+td.tm small { display: block; color: var(--muted); font-size: 12px; }
+td.num { font-family: var(--mono); }
+tr:last-child td { border-bottom: 0; }
+tr.cut td { border-bottom: 2px solid var(--ink); }
+.pos { color: var(--win); } .neg { color: var(--loss); }
+.legend { font-size: 13px; color: var(--muted); margin-top: 12px; }
+
+.award .kicker { margin-bottom: 10px; }
+.award h3 { font-size: 26px; line-height: 1.05; overflow-wrap: anywhere; }
+.award .val { font: 700 28px var(--mono); margin: 10px 0 4px; }
+.award p { font-size: 14.5px; margin: 6px 0 0; }
+
+.roundup p { font-size: 17px; margin: 0 0 16px; }
+.roundup p:first-of-type::first-letter { font: 800 64px/0.8 var(--serif); float: left; margin: 6px 8px 0 0; color: var(--accent); }
+.archive { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.archive a { display: inline-block; padding: 6px 12px; border: 1px solid var(--rule); border-radius: 999px; color: var(--ink); text-decoration: none; font: 500 13px var(--mono); }
+.archive a.cur { border-color: var(--accent); color: var(--accent); }
+.feature { margin-top: 24px; border: 1.5px solid var(--ink); padding: 20px; }
+.feature .side .pts { font-size: 26px; }
+.feature .side .team { font-family: var(--serif); font-weight: 800; font-size: 22px; letter-spacing: -.02em; }
+.feature .blurb { font-size: 16px; }
+.inj { font-size: 13px; color: var(--muted); margin: 8px 0 0; }
+.inj .kicker { display: inline; margin-right: 6px; font-size: 10px; }
+.inj b { color: var(--loss); font-weight: 600; }
+.lede.small h2 { font-size: clamp(32px, 7vw, 44px); margin: 8px 0 12px; }
+.section-copy { font-size: 16px; margin: 0 0 16px; }
+.pecking { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--rule); }
+.pecking li { display: grid; grid-template-columns: 32px minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--rule); }
+.pecking .rk { font: 800 24px var(--serif); color: var(--accent); }
+.pecking .nm { min-width: 0; }
+.pecking .nm b { display: block; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pecking small { display: block; font-size: 12px; color: var(--muted); }
+.pecking .st { display: flex; gap: 14px; font: 700 14px var(--mono); text-align: right; }
+.pecking .st small { font: 500 9px var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+.tiers { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr)); }
+.tier { border-top: 3px solid var(--rule); padding-top: 8px; min-width: 0; }
+.tier-in { border-top-color: var(--win); } .tier-miracle { border-top-color: var(--loss); }
+.tier ul { list-style: none; padding: 0; margin: 0; font-size: 14.5px; }
+.tier li { padding: 3px 0; overflow-wrap: anywhere; }
+.tier li .meta { white-space: nowrap; }
+.more { margin-top: 20px; display: flex; gap: 20px; flex-wrap: wrap; }
+.more a { color: var(--accent); font-weight: 600; text-decoration: none; }
+@media (max-width: 480px) { .pecking .st span:nth-child(2) { display: none; } }
+.training { margin-top: 44px; border-left: 4px solid var(--loss); }
+.training header { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 12px; align-items: center; margin-top: 4px; }
+.training .logo { width: 44px; height: 44px; }
+.training h3 { font-size: 28px; line-height: 1.05; overflow-wrap: anywhere; }
+.training .blurb { border-top: 0; padding-top: 0; font-size: 16px; }
+.report { list-style: none; padding: 0; margin: 12px 0 0; border-top: 1px solid var(--rule); }
+.report li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--rule); }
+.report .nm { min-width: 0; }
+.report small { display: block; color: var(--muted); font-size: 12px; }
+.report li.dead small { color: var(--loss); font-weight: 600; }
+.chip { flex: none; font: 700 10px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--loss);
+  border: 1px solid currentColor; border-radius: 999px; padding: 3px 8px; }
+.league-inj { margin: 12px 0 0; }
+.archived { background: var(--ink); color: var(--bg); font: 500 12px var(--mono); letter-spacing: .06em; padding: 10px 0; }
+.archived a { color: inherit; font-weight: 700; }
+footer { border-top: 1px solid var(--rule); padding-top: 20px; padding-bottom: 40px; }
+</style>
+</head>
+<body>
+
+
+
+
+
+
+<header class="masthead wrap">
+  <p class="kicker">Road to the Ticerado Bowl · 2026 · Regular season</p>
+  <h1>Week 15</h1>
+  <p class="dek">The schedule for the next slate hasn&#39;t posted, so we&#39;re stuck guessing, but the board is clear: Andy and Paul sit on top, and six teams are holding playoff spots.</p>
+  <div class="asof meta">Data as of DEC 22, 2026</div>
+</header>
+
+<nav class="tabs" aria-label="Sections"><div class="wrap">
+  <a href="#home" data-tab="home">Home</a>
+  <a href="#teams" data-tab="teams">Teams</a>
+  <a href="#standings" data-tab="standings">Standings</a>
+  <a href="#awards" data-tab="awards">Awards</a>
+  <a href="#roundup" data-tab="roundup">Round Up</a>
+</div></nav>
+
+<main class="wrap">
+  <section class="tab" id="home">
+    <p class="meta">Updated DEC 22, 2026 · Scores final through week 15</p>
+
+    
+
+    <div class="section-head"><h3>Last Week</h3><span class="meta">Week 15 · final · median 116.00</span></div>
+    <div class="lede small">
+      <h2>Joe Cashes the Check</h2>
+      <p>Joe took Top Dog with 144.8 and beat The Median&#39;s 124.4, led by 33.2 from Josh Allen. Greg had the week&#39;s biggest blowout, beating Dan 128.6 to 94.5, with Tetairoa McMillan putting up a league-best 35.5.</p><p>The closest game was Costa&#39;s 129.4 to 124.4 win over Reid, who had Jahmyr Gibbs at 31.5 and still lost. Medvene won with only 104.9 against George&#39;s week-low 87.2. Nick beat Ian 128.4 to 99.7 even though Bryce Young scored 35.0 for Ian. Eamonn beat Tex 116.0 to 90.4.</p>
+    </div>
+    <div class="cards">
+      
+      <article class="card match">
+        <div class="side won">
+    <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Charli_XCX_-_Brat_%28album_cover%29.png/640px-Charli_XCX_-_Brat_%28album_cover%29.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'LAK'}))">
+    <div class="nm"><span class="team">L.A. Kimballs</span>
+      <span class="mgr">Greg · 8-6</span></div>
+    <span class="pts">128.6</span>
+  </div>
+        <div class="side lost">
+    <img class="logo" src="https://g.espncdn.com/s/ffllm/logos/CatsAndDogs/cats_dogs-6.svg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'FLU'}))">
+    <div class="nm"><span class="team">The Flutes</span>
+      <span class="mgr">Dan · 8-6</span></div>
+    <span class="pts">94.5</span>
+  </div>
+        
+        <p class="top">Top gun: Tetairoa McMillan (WR) 35.5</p>
+        <p class="blurb">Greg won 128.6 to 94.5, the week&#39;s biggest blowout. Tetairoa McMillan&#39;s 35.5 was the top individual score, against a 12.55 projection. Dan&#39;s best was Matthew Stafford at 20.0.</p>
+      </article>
+      
+      <article class="card match">
+        <div class="side won">
+    <img class="logo" src="http://c3.nrostatic.com/sites/default/files/uploaded/petec.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'DLB'}))">
+    <div class="nm"><span class="team">Daejon Love Bomb</span>
+      <span class="mgr">Costa · 8-6</span></div>
+    <span class="pts">129.4</span>
+  </div>
+        <div class="side lost">
+    <img class="logo" src="https://g.espncdn.com/lm-static/logo-packs/ffl/GridironWarriors-MartinLaksman/warriors-13.svg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'FRA'}))">
+    <div class="nm"><span class="team">Never Gonna Gibbs You Up</span>
+      <span class="mgr">Reid · 8-6</span></div>
+    <span class="pts">124.4</span>
+  </div>
+        
+        <p class="top">Top gun: Jordan Love (QB) 29.2</p>
+        <p class="blurb">Costa survived 129.4 to 124.4. Jordan Love had 29.2, and Reid&#39;s Jahmyr Gibbs had 31.5, which wasn&#39;t enough. Reid has now lost three straight.</p>
+      </article>
+      
+      <article class="card match">
+        <div class="side won">
+    <img class="logo" src="https://g.espncdn.com/lm-static/logo-packs/ffl/Xmas-AndrewJanik/XMas_15.svg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'Nic'}))">
+    <div class="nm"><span class="team">Washington Murder Hornets</span>
+      <span class="mgr">Nick · 7-7</span></div>
+    <span class="pts">128.4</span>
+  </div>
+        <div class="side lost">
+    <img class="logo" src="https://g.espncdn.com/lm-static/logo-packs/core/BobsBurgers/Bob_Happy.svg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'MAR'}))">
+    <div class="nm"><span class="team">Hurts When I Twist Em</span>
+      <span class="mgr">Ian · 3-11</span></div>
+    <span class="pts">99.7</span>
+  </div>
+        
+        <p class="top">Top gun: Caleb Williams (QB) 33.7</p>
+        <p class="blurb">Nick won 128.4 to 99.7 behind Caleb Williams&#39; 33.7. Ian got 35.0 from Bryce Young and little else.</p>
+      </article>
+      
+      <article class="card match">
+        <div class="side won">
+    <img class="logo" src="https://st2.depositphotos.com/4265001/10158/v/950/depositphotos_101580264-stock-illustration-pug-dog-logo.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'LBT'}))">
+    <div class="nm"><span class="team">LB The Cookery</span>
+      <span class="mgr">Eamonn · 6-8</span></div>
+    <span class="pts">116.0</span>
+  </div>
+        <div class="side lost">
+    <img class="logo" src="https://g.espncdn.com/s/ffllm/logos/SuperCrusher-JamesYang/SuperCrusher-07.svg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'TC'}))">
+    <div class="nm"><span class="team">Nice Pitts</span>
+      <span class="mgr">Tex · 6-8</span></div>
+    <span class="pts">90.4</span>
+  </div>
+        
+        <p class="top">Top gun: DJ Moore (WR) 28.0</p>
+        <p class="blurb">Eamonn won 116.0 to 90.4, helped by DJ Moore&#39;s 28.0. Tex got 24.5 from Khalil Shakir and not much else.</p>
+      </article>
+      
+      <article class="card match">
+        <div class="side won">
+    <img class="logo" src="https://ih1.redbubble.net/image.3321528331.1146/raf,360x360,075,t,fafafa:ca443f4786.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'GEM'}))">
+    <div class="nm"><span class="team">Baby Billy&#39;s Bible Bonkers</span>
+      <span class="mgr">Joe · 6-8</span></div>
+    <span class="pts">144.8</span>
+  </div>
+        <div class="side lost">
+    <span class="logo ph">MED</span>
+    <div class="nm"><span class="team">The Median</span>
+      <span class="mgr"><span class="median-tag">LEAGUE MEDIAN</span></span></div>
+    <span class="pts">124.4</span>
+  </div>
+        
+        <p class="top">Top gun: Josh Allen (QB) 33.2</p>
+        <p class="blurb">Joe beat The Median 144.8 to 124.4 and took the week&#39;s top score. Josh Allen supplied 33.2 of it.</p>
+      </article>
+      
+      <article class="card match">
+        <div class="side lost">
+    <img class="logo" src="https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/dbccf890-c961-11f1-8ce4-316fd4d56b97" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'GT3'}))">
+    <div class="nm"><span class="team">Greg&#39;s Baby Dolls</span>
+      <span class="mgr">George · 7-7</span></div>
+    <span class="pts">87.2</span>
+  </div>
+        <div class="side won">
+    <img class="logo" src="http://chiefwritingwolf.files.wordpress.com/2012/06/randy-bish-062212.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'MED'}))">
+    <div class="nm"><span class="team">The Hebrew Hammer</span>
+      <span class="mgr">Medvene · 5-9</span></div>
+    <span class="pts">104.9</span>
+  </div>
+        
+        <p class="top">Top gun: Jaguars D/ST (D/ST) 20.3</p>
+        <p class="blurb">Medvene won with 104.9 against George&#39;s 87.2, the week&#39;s low. The Jaguars D/ST scored 20.3 for Medvene, and Ashton Jeanty&#39;s 19.0 led George.</p>
+      </article>
+      
+    </div>
+    <p class="more"><a href="#awards">Week 15 awards →</a> <a href="#standings">Full standings →</a></p>
+  </section>
+
+  <section class="tab" id="teams">
+    <div class="section-head" style="margin-top:0"><h3>The Teams</h3><span class="meta">Weekly scores · green = W</span></div>
+    <div class="cards">
+      
+      
+      <article class="card team-card">
+        <header>
+          <img class="logo" src="https://g.espncdn.com/lm-static/logo-packs/ffl/FrozenTundra-ToddDetwiler/TundraPack_10_01.svg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'GIG'}))">
+          <div style="min-width:0"><h3>Giggle Island</h3><span class="meta">Andy</span></div>
+          <div class="rec">11-3<small>#1</small></div>
+        </header>
+        <div class="spark" aria-hidden="true">
+          
+          
+          <span class="l" style="height:71.0%" title="Wk 1: 131.4"></span>
+          
+          
+          <span class="w" style="height:75.1%" title="Wk 2: 139.1"></span>
+          
+          
+          <span class="w" style="height:78.0%" title="Wk 3: 144.4"></span>
+          
+          
+          <span class="l" style="height:47.8%" title="Wk 4: 88.5"></span>
+          
+          
+          <span class="w" style="height:78.8%" title="Wk 5: 145.9"></span>
+          
+          
+          <span class="w" style="height:60.4%" title="Wk 6: 111.9"></span>
+          
+          
+          <span class="w" style="height:50.7%" title="Wk 7: 93.9"></span>
+          
+          
+          <span class="l" style="height:54.0%" title="Wk 8: 100.0"></span>
+          
+          
+          <span class="w" style="height:75.1%" title="Wk 9: 139.0"></span>
+          
+          
+          <span class="w" style="height:100.0%" title="Wk 10: 185.2"></span>
+          
+          
+          <span class="w" style="height:75.8%" title="Wk 11: 140.4"></span>
+          
+          
+          <span class="w" style="height:48.8%" title="Wk 12: 90.3"></span>
+          
+          
+          <span class="w" style="height:66.8%" title="Wk 13: 123.7"></span>
+          
+          
+          <span class="w" style="height:59.9%" title="Wk 14: 110.9"></span>
+          
+        </div>
+        <div class="stats meta"><span>PF 1744.6</span><span>Power #2</span><span>vs Median 10-4</span></div>
+        <p>11-3 with a W6 streak and the league&#39;s best record. The all-play mark (111-57) says he&#39;s good, though a little lucky.</p>
+      </article>
+      
+      <article class="card team-card">
+        <header>
+          <img class="logo" src="https://g.espncdn.com/s/ffllm/logos/CoachGruden-ChipWass/gruden-06.svg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'HIC'}))">
+          <div style="min-width:0"><h3>American Njigba Warrior</h3><span class="meta">Paul</span></div>
+          <div class="rec">10-4<small>#2</small></div>
+        </header>
+        <div class="spark" aria-hidden="true">
+          
+          
+          <span class="l" style="height:56.9%" title="Wk 1: 105.3"></span>
+          
+          
+          <span class="w" style="height:79.3%" title="Wk 2: 146.8"></span>
+          
+          
+          <span class="w" style="height:76.5%" title="Wk 3: 141.7"></span>
+          
+          
+          <span class="w" style="height:72.1%" title="Wk 4: 133.6"></span>
+          
+          
+          <span class="w" style="height:75.5%" title="Wk 5: 139.8"></span>
+          
+          
+          <span class="l" style="height:65.2%" title="Wk 6: 120.8"></span>
+          
+          
+          <span class="w" style="height:76.1%" title="Wk 7: 140.9"></span>
+          
+          
+          <span class="w" style="height:99.9%" title="Wk 8: 185.0"></span>
+          
+          
+          <span class="w" style="height:75.8%" title="Wk 9: 140.4"></span>
+          
+          
+          <span class="w" style="height:89.0%" title="Wk 10: 164.9"></span>
+          
+          
+          <span class="l" style="height:54.4%" title="Wk 11: 100.7"></span>
+          
+          
+          <span class="l" style="height:55.7%" title="Wk 12: 103.1"></span>
+          
+          
+          <span class="w" style="height:50.5%" title="Wk 13: 93.6"></span>
+          
+          
+          <span class="w" style="height:80.5%" title="Wk 14: 149.1"></span>
+          
+        </div>
+        <div class="stats meta"><span>PF 1865.7</span><span>Power #1</span><span>vs Median 10-4</span></div>
+        <p>10-4 and first in points scored at 1865.7. He&#39;s the best team on paper and the one nobody wants to face.</p>
+      </article>
+      
+      <article class="card team-card">
+        <header>
+          <img class="logo" src="http://c3.nrostatic.com/sites/default/files/uploaded/petec.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'DLB'}))">
+          <div style="min-width:0"><h3>Daejon Love Bomb</h3><span class="meta">Costa</span></div>
+          <div class="rec">8-6<small>#3</small></div>
+        </header>
+        <div class="spark" aria-hidden="true">
+          
+          
+          <span class="w" style="height:58.6%" title="Wk 1: 108.5"></span>
+          
+          
+          <span class="w" style="height:66.8%" title="Wk 2: 123.8"></span>
+          
+          
+          <span class="l" style="height:46.8%" title="Wk 3: 86.7"></span>
+          
+          
+          <span class="l" style="height:66.9%" title="Wk 4: 123.9"></span>
+          
+          
+          <span class="l" style="height:50.9%" title="Wk 5: 94.3"></span>
+          
+          
+          <span class="w" style="height:69.1%" title="Wk 6: 127.9"></span>
+          
+          
+          <span class="l" style="height:49.7%" title="Wk 7: 92.0"></span>
+          
+          
+          <span class="w" style="height:62.4%" title="Wk 8: 115.5"></span>
+          
+          
+          <span class="w" style="height:89.0%" title="Wk 9: 164.9"></span>
+          
+          
+          <span class="l" style="height:55.7%" title="Wk 10: 103.1"></span>
+          
+          
+          <span class="l" style="height:61.4%" title="Wk 11: 113.7"></span>
+          
+          
+          <span class="w" style="height:92.3%" title="Wk 12: 171.0"></span>
+          
+          
+          <span class="w" style="height:73.1%" title="Wk 13: 135.3"></span>
+          
+          
+          <span class="w" style="height:52.2%" title="Wk 14: 96.6"></span>
+          
+          
+          <span class="w" style="height:69.9%" title="Wk 15: 129.4"></span>
+          
+        </div>
+        <div class="stats meta"><span>PF 1657.2</span><span>Power #5</span><span>vs Median 9-6</span></div>
+        <p>8-6 and on a W3 streak. He holds a playoff spot, but the questionable receivers need watching.</p>
+      </article>
+      
+      <article class="card team-card">
+        <header>
+          <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Charli_XCX_-_Brat_%28album_cover%29.png/640px-Charli_XCX_-_Brat_%28album_cover%29.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'LAK'}))">
+          <div style="min-width:0"><h3>L.A. Kimballs</h3><span class="meta">Greg</span></div>
+          <div class="rec">8-6<small>#4</small></div>
+        </header>
+        <div class="spark" aria-hidden="true">
+          
+          
+          <span class="w" style="height:74.6%" title="Wk 1: 138.2"></span>
+          
+          
+          <span class="l" style="height:49.7%" title="Wk 2: 92.1"></span>
+          
+          
+          <span class="w" style="height:69.7%" title="Wk 3: 129.1"></span>
+          
+          
+          <span class="w" style="height:90.2%" title="Wk 4: 167.1"></span>
+          
+          
+          <span class="l" style="height:70.5%" title="Wk 5: 130.5"></span>
+          
+          
+          <span class="l" style="height:43.4%" title="Wk 6: 80.4"></span>
+          
+          
+          <span class="w" style="height:58.6%" title="Wk 7: 108.5"></span>
+          
+          
+          <span class="w" style="height:58.3%" title="Wk 8: 107.9"></span>
+          
+          
+          <span class="w" style="height:64.3%" title="Wk 9: 119.1"></span>
+          
+          
+          <span class="l" style="height:59.4%" title="Wk 10: 110.1"></span>
+          
+          
+          <span class="w" style="height:59.6%" title="Wk 11: 110.3"></span>
+          
+          
+          <span class="w" style="height:62.8%" title="Wk 12: 116.3"></span>
+          
+          
+          <span class="l" style="height:52.6%" title="Wk 13: 97.4"></span>
+          
+          
+          <span class="l" style="height:55.2%" title="Wk 14: 102.3"></span>
+          
+          
+          <span class="w" style="height:69.4%" title="Wk 15: 128.6"></span>
+          
+        </div>
+        <div class="stats meta"><span>PF 1609.3</span><span>Power #6</span><span>vs Median 9-2</span></div>
+        <p>8-6 after a 128.6 week. He&#39;s 9-2 against the median, so his scoring has been solid even with the L2 streak.</p>
+      </article>
+      
+      <article class="card team-card">
+        <header>
+          <img class="logo" src="https://g.espncdn.com/s/ffllm/logos/CatsAndDogs/cats_dogs-6.svg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'FLU'}))">
+          <div style="min-width:0"><h3>The Flutes</h3><span class="meta">Dan</span></div>
+          <div class="rec">8-6<small>#5</small></div>
+        </header>
+        <div class="spark" aria-hidden="true">
+          
+          
+          <span class="w" style="height:75.3%" title="Wk 1: 139.5"></span>
+          
+          
+          <span class="l" style="height:62.9%" title="Wk 2: 116.4"></span>
+          
+          
+          <span class="w" style="height:93.0%" title="Wk 3: 172.2"></span>
+          
+          
+          <span class="w" style="height:61.8%" title="Wk 4: 114.4"></span>
+          
+          
+          <span class="w" style="height:60.8%" title="Wk 5: 112.6"></span>
+          
+          
+          <span class="l" style="height:54.3%" title="Wk 6: 100.6"></span>
+          
+          
+          <span class="w" style="height:54.0%" title="Wk 7: 100.1"></span>
+          
+          
+          <span class="l" style="height:49.8%" title="Wk 8: 92.3"></span>
+          
+          
+          <span class="l" style="height:54.4%" title="Wk 9: 100.7"></span>
+          
+          
+          <span class="w" style="height:54.6%" title="Wk 10: 101.2"></span>
+          
+          
+          <span class="l" style="height:44.0%" title="Wk 11: 81.5"></span>
+          
+          
+          <span class="w" style="height:69.1%" title="Wk 12: 127.9"></span>
+          
+          
+          <span class="w" style="height:63.4%" title="Wk 13: 117.4"></span>
+          
+          
+          <span class="l" style="height:55.3%" title="Wk 14: 102.5"></span>
+          
+          
+          <span class="l" style="height:51.0%" title="Wk 15: 94.5"></span>
+          
+        </div>
+        <div class="stats meta"><span>PF 1579.3</span><span>Power #8</span><span>vs Median 6-8</span></div>
+        <p>8-6, but only 6-8 against the median. The 94.5 last week fits that pattern, and he&#39;s lucky to still be in the top six.</p>
+      </article>
+      
+      <article class="card team-card">
+        <header>
+          <img class="logo" src="https://g.espncdn.com/lm-static/logo-packs/ffl/GridironWarriors-MartinLaksman/warriors-13.svg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'FRA'}))">
+          <div style="min-width:0"><h3>Never Gonna Gibbs You Up</h3><span class="meta">Reid</span></div>
+          <div class="rec">8-6<small>#6</small></div>
+        </header>
+        <div class="spark" aria-hidden="true">
+          
+          
+          <span class="w" style="height:66.6%" title="Wk 1: 123.4"></span>
+          
+          
+          <span class="l" style="height:50.3%" title="Wk 2: 93.1"></span>
+          
+          
+          <span class="w" style="height:70.7%" title="Wk 3: 130.9"></span>
+          
+          
+          <span class="w" style="height:67.8%" title="Wk 4: 125.6"></span>
+          
+          
+          <span class="w" style="height:80.8%" title="Wk 5: 149.7"></span>
+          
+          
+          <span class="l" style="height:42.1%" title="Wk 6: 77.9"></span>
+          
+          
+          <span class="w" style="height:61.3%" title="Wk 7: 113.5"></span>
+          
+          
+          <span class="w" style="height:68.5%" title="Wk 8: 126.9"></span>
+          
+          
+          <span class="l" style="height:53.3%" title="Wk 9: 98.8"></span>
+          
+          
+          <span class="w" style="height:80.7%" title="Wk 10: 149.5"></span>
+          
+          
+          <span class="w" style="height:59.3%" title="Wk 11: 109.9"></span>
+          
+          
+          <span class="l" style="height:57.6%" title="Wk 12: 106.6"></span>
+          
+          
+          <span class="l" style="height:47.8%" title="Wk 13: 88.6"></span>
+          
+          
+          <span class="l" style="height:41.7%" title="Wk 14: 77.2"></span>
+          
+          
+          <span class="l" style="height:67.2%" title="Wk 15: 124.4"></span>
+          
+        </div>
+        <div class="stats meta"><span>PF 1571.6</span><span>Power #7</span><span>vs Median 8-6</span></div>
+        <p>8-6 but on a three-game skid. A 124.4 losing score was the heartbreaker, and the record is sliding faster than the scoring.</p>
+      </article>
+      
+      <article class="card team-card">
+        <header>
+          <img class="logo" src="https://g.espncdn.com/lm-static/logo-packs/ffl/Xmas-AndrewJanik/XMas_15.svg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'Nic'}))">
+          <div style="min-width:0"><h3>Washington Murder Hornets</h3><span class="meta">Nick</span></div>
+          <div class="rec">7-7<small>#7</small></div>
+        </header>
+        <div class="spark" aria-hidden="true">
+          
+          
+          <span class="l" style="height:68.8%" title="Wk 1: 127.5"></span>
+          
+          
+          <span class="w" style="height:54.3%" title="Wk 2: 100.5"></span>
+          
+          
+          <span class="w" style="height:55.3%" title="Wk 3: 102.4"></span>
+          
+          
+          <span class="l" style="height:57.8%" title="Wk 4: 107.0"></span>
+          
+          
+          <span class="w" style="height:66.8%" title="Wk 5: 123.7"></span>
+          
+          
+          <span class="w" style="height:59.2%" title="Wk 6: 109.6"></span>
+          
+          
+          <span class="w" style="height:69.8%" title="Wk 7: 129.2"></span>
+          
+          
+          <span class="w" style="height:78.8%" title="Wk 8: 145.9"></span>
+          
+          
+          <span class="l" style="height:54.4%" title="Wk 9: 100.7"></span>
+          
+          
+          <span class="l" style="height:65.0%" title="Wk 10: 120.4"></span>
+          
+          
+          <span class="l" style="height:53.3%" title="Wk 11: 98.8"></span>
+          
+          
+          <span class="l" style="height:82.2%" title="Wk 12: 152.2"></span>
+          
+          
+          <span class="l" style="height:50.4%" title="Wk 13: 93.3"></span>
+          
+          
+          <span class="w" style="height:78.2%" title="Wk 14: 144.9"></span>
+          
+          
+          <span class="w" style="height:69.3%" title="Wk 15: 128.4"></span>
+          
+        </div>
+        <div class="stats meta"><span>PF 1656.1</span><span>Power #4</span><span>vs Median 9-4</span></div>
+        <p>7-7 but 104-73 in all-play, so he&#39;s better than the record. A W1 streak has him knocking on the door.</p>
+      </article>
+      
+      <article class="card team-card">
+        <header>
+          <img class="logo" src="https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/dbccf890-c961-11f1-8ce4-316fd4d56b97" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'GT3'}))">
+          <div style="min-width:0"><h3>Greg&#39;s Baby Dolls</h3><span class="meta">George</span></div>
+          <div class="rec">7-7<small>#8</small></div>
+        </header>
+        <div class="spark" aria-hidden="true">
+          
+          
+          <span class="w" style="height:86.6%" title="Wk 1: 160.4"></span>
+          
+          
+          <span class="l" style="height:32.5%" title="Wk 2: 60.2"></span>
+          
+          
+          <span class="l" style="height:53.2%" title="Wk 3: 98.5"></span>
+          
+          
+          <span class="w" style="height:61.7%" title="Wk 4: 114.2"></span>
+          
+          
+          <span class="w" style="height:62.2%" title="Wk 5: 115.2"></span>
+          
+          
+          <span class="w" style="height:52.3%" title="Wk 6: 96.9"></span>
+          
+          
+          <span class="l" style="height:60.5%" title="Wk 7: 112.1"></span>
+          
+          
+          <span class="w" style="height:53.3%" title="Wk 8: 98.7"></span>
+          
+          
+          <span class="l" style="height:54.9%" title="Wk 9: 101.6"></span>
+          
+          
+          <span class="w" style="height:49.3%" title="Wk 10: 91.3"></span>
+          
+          
+          <span class="w" style="height:63.1%" title="Wk 11: 116.8"></span>
+          
+          
+          <span class="l" style="height:58.9%" title="Wk 12: 109.1"></span>
+          
+          
+          <span class="l" style="height:40.0%" title="Wk 13: 74.0"></span>
+          
+          
+          <span class="l" style="height:54.9%" title="Wk 14: 101.7"></span>
+          
+          
+          <span class="l" style="height:47.1%" title="Wk 15: 87.2"></span>
+          
+        </div>
+        <div class="stats meta"><span>PF 1450.7</span><span>Power #10</span><span>vs Median 3-10</span></div>
+        <p>7-7 but with 69-109 all-play and a 3-10 mark against the median. He&#39;s lost three straight and had the week-low score.</p>
+      </article>
+      
+      <article class="card team-card">
+        <header>
+          <img class="logo" src="https://ih1.redbubble.net/image.3321528331.1146/raf,360x360,075,t,fafafa:ca443f4786.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'GEM'}))">
+          <div style="min-width:0"><h3>Baby Billy&#39;s Bible Bonkers</h3><span class="meta">Joe</span></div>
+          <div class="rec">6-8<small>#9</small></div>
+        </header>
+        <div class="spark" aria-hidden="true">
+          
+          
+          <span class="w" style="height:57.7%" title="Wk 1: 106.8"></span>
+          
+          
+          <span class="w" style="height:53.3%" title="Wk 2: 98.8"></span>
+          
+          
+          <span class="l" style="height:56.9%" title="Wk 3: 105.3"></span>
+          
+          
+          <span class="l" style="height:54.5%" title="Wk 4: 101.0"></span>
+          
+          
+          <span class="l" style="height:53.2%" title="Wk 5: 98.6"></span>
+          
+          
+          <span class="w" style="height:72.0%" title="Wk 6: 133.3"></span>
+          
+          
+          <span class="l" style="height:69.3%" title="Wk 7: 128.3"></span>
+          
+          
+          <span class="l" style="height:73.8%" title="Wk 8: 136.7"></span>
+          
+          
+          <span class="l" style="height:72.6%" title="Wk 9: 134.5"></span>
+          
+          
+          <span class="l" style="height:53.8%" title="Wk 10: 99.6"></span>
+          
+          
+          <span class="w" style="height:76.3%" title="Wk 11: 141.4"></span>
+          
+          
+          <span class="l" style="height:45.6%" title="Wk 12: 84.4"></span>
+          
+          
+          <span class="w" style="height:70.2%" title="Wk 13: 130.1"></span>
+          
+          
+          <span class="w" style="height:88.8%" title="Wk 14: 164.5"></span>
+          
+          
+          <span class="w" style="height:78.2%" title="Wk 15: 144.8"></span>
+          
+        </div>
+        <div class="stats meta"><span>PF 1663.3</span><span>Power #3</span><span>vs Median 9-6</span></div>
+        <p>6-8 and 9-6 against the median, which is the cruelest split in the league. He&#39;s on a W2 streak and scored 144.8 for Top Dog.</p>
+      </article>
+      
+      <article class="card team-card">
+        <header>
+          <img class="logo" src="https://g.espncdn.com/s/ffllm/logos/SuperCrusher-JamesYang/SuperCrusher-07.svg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'TC'}))">
+          <div style="min-width:0"><h3>Nice Pitts</h3><span class="meta">Tex</span></div>
+          <div class="rec">6-8<small>#10</small></div>
+        </header>
+        <div class="spark" aria-hidden="true">
+          
+          
+          <span class="l" style="height:56.6%" title="Wk 1: 104.8"></span>
+          
+          
+          <span class="l" style="height:50.2%" title="Wk 2: 93.0"></span>
+          
+          
+          <span class="l" style="height:54.7%" title="Wk 3: 101.3"></span>
+          
+          
+          <span class="w" style="height:70.4%" title="Wk 4: 130.3"></span>
+          
+          
+          <span class="l" style="height:60.3%" title="Wk 5: 111.6"></span>
+          
+          
+          <span class="l" style="height:55.0%" title="Wk 6: 101.9"></span>
+          
+          
+          <span class="l" style="height:53.1%" title="Wk 7: 98.4"></span>
+          
+          
+          <span class="l" style="height:48.7%" title="Wk 8: 90.1"></span>
+          
+          
+          <span class="w" style="height:55.1%" title="Wk 9: 102.0"></span>
+          
+          
+          <span class="w" style="height:71.2%" title="Wk 10: 131.8"></span>
+          
+          
+          <span class="w" style="height:65.2%" title="Wk 11: 120.8"></span>
+          
+          
+          <span class="w" style="height:41.5%" title="Wk 12: 76.8"></span>
+          
+          
+          <span class="w" style="height:59.6%" title="Wk 13: 110.4"></span>
+          
+          
+          <span class="l" style="height:45.2%" title="Wk 14: 83.7"></span>
+          
+          
+          <span class="l" style="height:48.8%" title="Wk 15: 90.4"></span>
+          
+        </div>
+        <div class="stats meta"><span>PF 1456.9</span><span>Power #9</span><span>vs Median 4-9</span></div>
+        <p>6-8 with a 90.4 last week. He&#39;s a long shot with an average of 103.15.</p>
+      </article>
+      
+      <article class="card team-card">
+        <header>
+          <img class="logo" src="https://st2.depositphotos.com/4265001/10158/v/950/depositphotos_101580264-stock-illustration-pug-dog-logo.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'LBT'}))">
+          <div style="min-width:0"><h3>LB The Cookery</h3><span class="meta">Eamonn</span></div>
+          <div class="rec">6-8<small>#11</small></div>
+        </header>
+        <div class="spark" aria-hidden="true">
+          
+          
+          <span class="l" style="height:64.7%" title="Wk 1: 119.8"></span>
+          
+          
+          <span class="w" style="height:65.1%" title="Wk 2: 120.5"></span>
+          
+          
+          <span class="l" style="height:45.5%" title="Wk 3: 84.3"></span>
+          
+          
+          <span class="l" style="height:43.4%" title="Wk 4: 80.3"></span>
+          
+          
+          <span class="l" style="height:59.7%" title="Wk 5: 110.6"></span>
+          
+          
+          <span class="l" style="height:39.1%" title="Wk 6: 72.4"></span>
+          
+          
+          <span class="w" style="height:88.9%" title="Wk 7: 164.6"></span>
+          
+          
+          <span class="w" style="height:67.1%" title="Wk 8: 124.2"></span>
+          
+          
+          <span class="l" style="height:51.6%" title="Wk 9: 95.5"></span>
+          
+          
+          <span class="l" style="height:37.5%" title="Wk 10: 69.5"></span>
+          
+          
+          <span class="w" style="height:55.3%" title="Wk 11: 102.5"></span>
+          
+          
+          <span class="l" style="height:38.8%" title="Wk 12: 71.8"></span>
+          
+          
+          <span class="w" style="height:52.9%" title="Wk 13: 97.9"></span>
+          
+          
+          <span class="w" style="height:60.9%" title="Wk 14: 112.8"></span>
+          
+          
+          <span class="w" style="height:62.6%" title="Wk 15: 116.0"></span>
+          
+        </div>
+        <div class="stats meta"><span>PF 1426.7</span><span>Power #12</span><span>vs Median 5-8</span></div>
+        <p>6-8 and on a W2 streak. He left Jordan Addison&#39;s 19.5 on the bench, so he had to win with the wrong starter.</p>
+      </article>
+      
+      <article class="card team-card">
+        <header>
+          <img class="logo" src="http://chiefwritingwolf.files.wordpress.com/2012/06/randy-bish-062212.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'MED'}))">
+          <div style="min-width:0"><h3>The Hebrew Hammer</h3><span class="meta">Medvene</span></div>
+          <div class="rec">5-9<small>#13</small></div>
+        </header>
+        <div class="spark" aria-hidden="true">
+          
+          
+          <span class="w" style="height:64.3%" title="Wk 1: 119.1"></span>
+          
+          
+          <span class="l" style="height:40.3%" title="Wk 2: 74.7"></span>
+          
+          
+          <span class="l" style="height:35.6%" title="Wk 3: 65.9"></span>
+          
+          
+          <span class="w" style="height:75.5%" title="Wk 4: 139.9"></span>
+          
+          
+          <span class="w" style="height:82.3%" title="Wk 5: 152.4"></span>
+          
+          
+          <span class="l" style="height:49.4%" title="Wk 6: 91.4"></span>
+          
+          
+          <span class="l" style="height:50.2%" title="Wk 7: 92.9"></span>
+          
+          
+          <span class="l" style="height:48.1%" title="Wk 8: 89.1"></span>
+          
+          
+          <span class="w" style="height:55.6%" title="Wk 9: 103.0"></span>
+          
+          
+          <span class="l" style="height:56.6%" title="Wk 10: 104.8"></span>
+          
+          
+          <span class="l" style="height:51.0%" title="Wk 11: 94.4"></span>
+          
+          
+          <span class="w" style="height:75.1%" title="Wk 12: 139.1"></span>
+          
+          
+          <span class="l" style="height:45.8%" title="Wk 13: 84.8"></span>
+          
+          
+          <span class="l" style="height:49.4%" title="Wk 14: 91.5"></span>
+          
+          
+          <span class="w" style="height:56.6%" title="Wk 15: 104.9"></span>
+          
+        </div>
+        <div class="stats meta"><span>PF 1443.0</span><span>Power #11</span><span>vs Median 4-10</span></div>
+        <p>5-9, but he won with 104.9 last week. His record is a long way from a playoff spot.</p>
+      </article>
+      
+      <article class="card team-card">
+        <header>
+          <img class="logo" src="https://g.espncdn.com/lm-static/logo-packs/core/BobsBurgers/Bob_Happy.svg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo ph',textContent:'MAR'}))">
+          <div style="min-width:0"><h3>Hurts When I Twist Em</h3><span class="meta">Ian</span></div>
+          <div class="rec">3-11<small>#14</small></div>
+        </header>
+        <div class="spark" aria-hidden="true">
+          
+          
+          <span class="l" style="height:44.1%" title="Wk 1: 81.7"></span>
+          
+          
+          <span class="w" style="height:91.1%" title="Wk 2: 168.8"></span>
+          
+          
+          <span class="l" style="height:45.6%" title="Wk 3: 84.4"></span>
+          
+          
+          <span class="l" style="height:54.6%" title="Wk 4: 101.1"></span>
+          
+          
+          <span class="l" style="height:53.2%" title="Wk 5: 98.5"></span>
+          
+          
+          <span class="w" style="height:61.8%" title="Wk 6: 114.4"></span>
+          
+          
+          <span class="l" style="height:48.9%" title="Wk 7: 90.6"></span>
+          
+          
+          <span class="l" style="height:51.9%" title="Wk 8: 96.1"></span>
+          
+          
+          <span class="l" style="height:42.2%" title="Wk 9: 78.1"></span>
+          
+          
+          <span class="l" style="height:28.0%" title="Wk 10: 51.8"></span>
+          
+          
+          <span class="l" style="height:49.6%" title="Wk 11: 91.9"></span>
+          
+          
+          <span class="w" style="height:96.9%" title="Wk 12: 179.5"></span>
+          
+          
+          <span class="l" style="height:41.8%" title="Wk 13: 77.5"></span>
+          
+          
+          <span class="l" style="height:38.3%" title="Wk 14: 70.9"></span>
+          
+          
+          <span class="l" style="height:53.8%" title="Wk 15: 99.7"></span>
+          
+        </div>
+        <div class="stats meta"><span>PF 1385.3</span><span>Power #13</span><span>vs Median 3-12</span></div>
+        <p>3-11 and last in the power rankings at 47-131. Bryce Young&#39;s 35.0 was the one bright spot.</p>
+      </article>
+      
+    </div>
+  </section>
+
+  <section class="tab" id="standings">
+    <div class="section-head" style="margin-top:0"><h3>Standings</h3><span class="meta">Through week 15</span></div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>#</th><th class="tm">Team</th><th>W-L</th><th>PF</th><th>PA</th><th>All-Play</th><th>vs Med</th><th>Luck</th><th>Pwr</th><th>Strk</th></tr></thead>
+        <tbody>
+        
+          <tr><td class="num">1</td>
+            <td class="tm">Giggle Island<small>Andy</small></td>
+            <td class="num">11-3</td>
+            <td class="num">1744.6</td>
+            <td class="num">1514.6</td>
+            <td class="num">111-57</td>
+            <td class="num">10-4</td>
+            <td class="num pos">+1.8</td>
+            <td class="num">2</td>
+            <td class="num">W6</td></tr>
+        
+          <tr><td class="num">2</td>
+            <td class="tm">American Njigba Warrior<small>Paul</small></td>
+            <td class="num">10-4</td>
+            <td class="num">1865.7</td>
+            <td class="num">1433.5</td>
+            <td class="num">121-47</td>
+            <td class="num">10-4</td>
+            <td class="num ">-0.1</td>
+            <td class="num">1</td>
+            <td class="num">W2</td></tr>
+        
+          <tr><td class="num">3</td>
+            <td class="tm">Daejon Love Bomb<small>Costa</small></td>
+            <td class="num">8-6</td>
+            <td class="num">1657.2</td>
+            <td class="num">1551.4</td>
+            <td class="num">103-75</td>
+            <td class="num">9-6</td>
+            <td class="num ">-0.1</td>
+            <td class="num">5</td>
+            <td class="num">W3</td></tr>
+        
+          <tr><td class="num">4</td>
+            <td class="tm">L.A. Kimballs<small>Greg</small></td>
+            <td class="num">8-6</td>
+            <td class="num">1609.3</td>
+            <td class="num">1585.0</td>
+            <td class="num">103-75</td>
+            <td class="num">9-2</td>
+            <td class="num ">-0.1</td>
+            <td class="num">6</td>
+            <td class="num">L2</td></tr>
+        
+          <tr><td class="num">5</td>
+            <td class="tm">The Flutes<small>Dan</small></td>
+            <td class="num">8-6</td>
+            <td class="num">1579.3</td>
+            <td class="num">1512.4</td>
+            <td class="num">86-91</td>
+            <td class="num">6-8</td>
+            <td class="num pos">+1.2</td>
+            <td class="num">8</td>
+            <td class="num">L1</td></tr>
+        
+          <tr><td class="num">6</td>
+            <td class="tm">Never Gonna Gibbs You Up<small>Reid</small></td>
+            <td class="num">8-6</td>
+            <td class="num">1571.6</td>
+            <td class="num">1482.4</td>
+            <td class="num">90-88</td>
+            <td class="num">8-6</td>
+            <td class="num pos">+0.9</td>
+            <td class="num">7</td>
+            <td class="num">L3</td></tr>
+        
+          <tr><td class="num">7</td>
+            <td class="tm">Washington Murder Hornets<small>Nick</small></td>
+            <td class="num">7-7</td>
+            <td class="num">1656.1</td>
+            <td class="num">1666.8</td>
+            <td class="num">104-73</td>
+            <td class="num">9-4</td>
+            <td class="num neg">-1.2</td>
+            <td class="num">4</td>
+            <td class="num">W1</td></tr>
+        
+          <tr><td class="num">8</td>
+            <td class="tm">Greg&#39;s Baby Dolls<small>George</small></td>
+            <td class="num">7-7</td>
+            <td class="num">1450.7</td>
+            <td class="num">1638.8</td>
+            <td class="num">69-109</td>
+            <td class="num">3-10</td>
+            <td class="num pos">+1.6</td>
+            <td class="num">10</td>
+            <td class="num">L3</td></tr>
+        
+          <tr><td class="num">9</td>
+            <td class="tm">Baby Billy&#39;s Bible Bonkers<small>Joe</small></td>
+            <td class="num">6-8</td>
+            <td class="num">1663.3</td>
+            <td class="num">1624.3</td>
+            <td class="num">109-69</td>
+            <td class="num">9-6</td>
+            <td class="num neg">-2.6</td>
+            <td class="num">3</td>
+            <td class="num">W2</td></tr>
+        
+          <tr><td class="num">10</td>
+            <td class="tm">Nice Pitts<small>Tex</small></td>
+            <td class="num">6-8</td>
+            <td class="num">1456.9</td>
+            <td class="num">1401.8</td>
+            <td class="num">70-108</td>
+            <td class="num">4-9</td>
+            <td class="num pos">+0.5</td>
+            <td class="num">9</td>
+            <td class="num">L1</td></tr>
+        
+          <tr><td class="num">11</td>
+            <td class="tm">LB The Cookery<small>Eamonn</small></td>
+            <td class="num">6-8</td>
+            <td class="num">1426.7</td>
+            <td class="num">1515.6</td>
+            <td class="num">66-112</td>
+            <td class="num">5-8</td>
+            <td class="num pos">+0.8</td>
+            <td class="num">12</td>
+            <td class="num">W2</td></tr>
+        
+          <tr><td class="num">13</td>
+            <td class="tm">The Hebrew Hammer<small>Medvene</small></td>
+            <td class="num">5-9</td>
+            <td class="num">1443.0</td>
+            <td class="num">1538.5</td>
+            <td class="num">67-111</td>
+            <td class="num">4-10</td>
+            <td class="num ">-0.3</td>
+            <td class="num">11</td>
+            <td class="num">L2</td></tr>
+        
+          <tr><td class="num">14</td>
+            <td class="tm">Hurts When I Twist Em<small>Ian</small></td>
+            <td class="num">3-11</td>
+            <td class="num">1385.3</td>
+            <td class="num">1738.2</td>
+            <td class="num">47-131</td>
+            <td class="num">3-12</td>
+            <td class="num neg">-0.7</td>
+            <td class="num">13</td>
+            <td class="num">L2</td></tr>
+        
+        </tbody>
+      </table>
+    </div>
+    <p class="legend"><b>All-Play</b>: record if you played every team every week. <b>vs Med</b>: weeks above the league median. <b>Luck</b>: actual wins minus all-play-expected wins. <b>Pwr</b>: rank by all-play win %.</p>
+  </section>
+
+  <section class="tab" id="awards">
+    <div class="section-head" style="margin-top:0"><h3>Week 15 Awards</h3></div>
+    <div class="cards">
+      
+      <article class="card award">
+        <p class="kicker">Top Dog</p>
+        <h3>Baby Billy&#39;s Bible Bonkers</h3>
+        <span class="meta">Joe</span>
+        <div class="val">144.8</div>
+        <p>Joe took the weekly payout with 144.8, and Josh Allen&#39;s 33.2 did a lot of the work.</p>
+      </article>
+      
+      <article class="card award">
+        <p class="kicker">Basement Dweller</p>
+        <h3>Greg&#39;s Baby Dolls</h3>
+        <span class="meta">George</span>
+        <div class="val">87.2</div>
+        <p>George&#39;s 87.2 was the week&#39;s low, and Ashton Jeanty&#39;s 19.0 was the best he could manage.</p>
+      </article>
+      
+      <article class="card award">
+        <p class="kicker">Biggest Blowout</p>
+        <h3>L.A. Kimballs</h3>
+        <span class="meta">Greg</span>
+        <div class="val">34.1</div>
+        <p>Greg beat Dan by 34.1, with Tetairoa McMillan doing most of the damage.</p>
+      </article>
+      
+      <article class="card award">
+        <p class="kicker">Nail-Biter</p>
+        <h3>Daejon Love Bomb</h3>
+        <span class="meta">Costa</span>
+        <div class="val">5.0</div>
+        <p>Costa held off Reid by 5.0, which makes for a tight week at the 8-6 pile-up.</p>
+      </article>
+      
+      <article class="card award">
+        <p class="kicker">Daylight Robbery</p>
+        <h3>The Hebrew Hammer</h3>
+        <span class="meta">Medvene</span>
+        <div class="val">104.9</div>
+        <p>Medvene won with just 104.9, which is about as cheap as a win gets.</p>
+      </article>
+      
+      <article class="card award">
+        <p class="kicker">Heartbreaker</p>
+        <h3>Never Gonna Gibbs You Up</h3>
+        <span class="meta">Reid</span>
+        <div class="val">124.4</div>
+        <p>Reid scored 124.4 and still lost, with Gibbs putting up 31.5 for nothing.</p>
+      </article>
+      
+      <article class="card award">
+        <p class="kicker">Player of the Week</p>
+        <h3>L.A. Kimballs</h3>
+        <span class="meta">Greg</span>
+        <div class="val">35.5</div>
+        <p>Tetairoa McMillan scored 35.5 for Greg against a 12.55 projection.</p>
+      </article>
+      
+      <article class="card award">
+        <p class="kicker">Bench Blunder</p>
+        <h3>LB The Cookery</h3>
+        <span class="meta">Eamonn</span>
+        <div class="val">17.0</div>
+        <p>Eamonn started Ladd McConkey (2.5) over Jordan Addison (19.5), a 17.0-point mistake.</p>
+      </article>
+      
+    </div>
+  </section>
+
+  <section class="tab roundup" id="roundup">
+    <p class="kicker">The Round Up · Week 15</p>
+    <h2 style="font-size:clamp(40px,9vw,60px);margin:4px 0 24px">State of the League</h2>
+    <p>State of the league: Andy and Paul are the two best teams by record and by all-play. Paul has the points (1865.7 scored), and Andy has the better record.</p><p>The middle is a traffic jam. Costa, Greg, Dan and Reid are all 8-6, with Nick and George one game back at 7-7. Dan and George are the ones the numbers say are overdue for a fall.</p><p>Trends: Joe (W2, 144.8) and Nick (W1) are hot and underrated, while Reid&#39;s three-game skid is the one to worry about. Costa&#39;s injury list could change his week.</p><p>What to watch: the next slate isn&#39;t posted yet. Check the matchups when they land, because the 8-6 and 7-7 teams all have something to play for.</p>
+    <div class="section-head"><h3>Archive</h3></div>
+    <ul class="archive">
+      <li><a class="cur" href="../weeks/week15.html">Week 15</a></li><li><a class="" href="../weeks/week14.html">Week 14</a></li><li><a class="" href="../weeks/week13.html">Week 13</a></li><li><a class="" href="../weeks/week12.html">Week 12</a></li><li><a class="" href="../weeks/week11.html">Week 11</a></li><li><a class="" href="../weeks/week10.html">Week 10</a></li><li><a class="" href="../weeks/week9.html">Week 9</a></li><li><a class="" href="../weeks/week8.html">Week 8</a></li><li><a class="" href="../weeks/week7.html">Week 7</a></li><li><a class="" href="../weeks/week6.html">Week 6</a></li><li><a class="" href="../weeks/week5.html">Week 5</a></li><li><a class="" href="../weeks/week4.html">Week 4</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="wrap meta">Road to the Ticerado Bowl · generated 2026-12-22 11:16 · <a href="../index.html" style="color:inherit">latest</a></footer>
+
+<script>
+(function () {
+  document.documentElement.classList.add("js");
+  var tabs = ["home", "teams", "standings", "awards", "roundup"];
+  function show() {
+    var id = location.hash.slice(1);
+    if (tabs.indexOf(id) < 0) id = "home";
+    tabs.forEach(function (t) {
+      document.getElementById(t).classList.toggle("active", t === id);
+      var a = document.querySelector('nav.tabs a[data-tab="' + t + '"]');
+      if (t === id) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+    });
+  }
+  window.addEventListener("hashchange", function () { show(); window.scrollTo(0, document.querySelector("nav.tabs").offsetTop); });
+  show();
+})();
+</script>
+</body>
+</html>
