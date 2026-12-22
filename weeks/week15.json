@@ -2,12 +2,12 @@
  "data": {
   "league_name": "Road to the Ticerado Bowl",
   "season": 2026,
-  "week": 15,
-  "next_week": null,
+  "week": 14,
+  "next_week": 15,
   "reg_season_weeks": 14,
   "playoff_teams": 6,
   "fake_team_id": "22",
-  "generated_at": "2026-12-22T11:16",
+  "generated_at": "2026-12-22T11:26",
   "teams": {
    "1": {
     "id": "1",
@@ -237,6 +237,7 @@
   "weeks": {
    "1": [
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "17",
       "score": 131.4,
@@ -469,6 +470,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "6",
       "score": 119.1,
@@ -701,6 +703,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "22",
       "score": 119.7,
@@ -933,6 +936,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "12",
       "score": 123.4,
@@ -1165,6 +1169,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "20",
       "score": 106.8,
@@ -1397,6 +1402,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "1",
       "score": 138.2,
@@ -1629,6 +1635,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "13",
       "score": 108.5,
@@ -1863,6 +1870,7 @@
    ],
    "2": [
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "7",
       "score": 116.4,
@@ -2095,6 +2103,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "21",
       "score": 60.2,
@@ -2336,6 +2345,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "18",
       "score": 120.5,
@@ -2577,6 +2587,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "9",
       "score": 168.8,
@@ -2809,6 +2820,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "14",
       "score": 100.5,
@@ -3041,6 +3053,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "4",
       "score": 93.0,
@@ -3273,6 +3286,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "13",
       "score": 123.8,
@@ -3300,7 +3314,7 @@
         "slot": "WR",
         "pts": 17.5,
         "proj": 8.72,
-        "injury": null
+        "injury": "OUT"
        },
        {
         "name": "George Kittle",
@@ -3516,6 +3530,7 @@
    ],
    "3": [
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "21",
       "score": 98.5,
@@ -3757,6 +3772,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "11",
       "score": 141.7,
@@ -3989,6 +4005,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "17",
       "score": 144.4,
@@ -4221,6 +4238,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "6",
       "score": 65.9,
@@ -4462,6 +4480,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "22",
       "score": 102.4,
@@ -4694,6 +4713,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "12",
       "score": 130.9,
@@ -4918,7 +4938,7 @@
         "slot": "BE",
         "pts": 5.0,
         "proj": 7.24,
-        "injury": null
+        "injury": "OUT"
        }
       ],
       "ir": [],
@@ -4926,6 +4946,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "20",
       "score": 105.3,
@@ -5178,6 +5199,7 @@
    ],
    "4": [
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "7",
       "score": 114.4,
@@ -5410,6 +5432,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "9",
       "score": 101.1,
@@ -5651,6 +5674,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "14",
       "score": 107.0,
@@ -5892,6 +5916,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "4",
       "score": 130.3,
@@ -6125,6 +6150,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "13",
       "score": 123.9,
@@ -6366,6 +6392,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "1",
       "score": 167.1,
@@ -6607,6 +6634,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "20",
       "score": 101.0,
@@ -6859,6 +6887,7 @@
    ],
    "5": [
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "9",
       "score": 98.5,
@@ -7100,6 +7129,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "18",
       "score": 110.6,
@@ -7350,6 +7380,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "21",
       "score": 115.2,
@@ -7600,6 +7631,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "11",
       "score": 139.8,
@@ -7832,6 +7864,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "17",
       "score": 145.9,
@@ -8073,6 +8106,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "6",
       "score": 152.4,
@@ -8323,6 +8357,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "22",
       "score": 115.2,
@@ -8566,6 +8601,7 @@
    ],
    "6": [
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "7",
       "score": 100.6,
@@ -8816,6 +8852,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "4",
       "score": 101.9,
@@ -9057,6 +9094,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "13",
       "score": 127.9,
@@ -9298,6 +9336,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "1",
       "score": 80.4,
@@ -9539,6 +9578,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "20",
       "score": 133.3,
@@ -9771,6 +9811,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "12",
       "score": 77.9,
@@ -10012,6 +10053,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "22",
       "score": 101.9,
@@ -10246,6 +10288,7 @@
    ],
    "7": [
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "4",
       "score": 98.4,
@@ -10496,6 +10539,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "14",
       "score": 129.2,
@@ -10737,6 +10781,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "9",
       "score": 90.6,
@@ -10978,6 +11023,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "18",
       "score": 164.6,
@@ -11228,6 +11274,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "21",
       "score": 112.1,
@@ -11478,6 +11525,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "11",
       "score": 140.9,
@@ -11710,6 +11758,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "17",
       "score": 93.9,
@@ -11944,6 +11993,7 @@
    ],
    "8": [
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "7",
       "score": 92.3,
@@ -12194,6 +12244,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "1",
       "score": 107.9,
@@ -12444,6 +12495,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "20",
       "score": 136.7,
@@ -12694,6 +12746,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "12",
       "score": 126.9,
@@ -12944,6 +12997,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "22",
       "score": 107.9,
@@ -13185,6 +13239,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "6",
       "score": 89.1,
@@ -13417,6 +13472,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "17",
       "score": 100.0,
@@ -13651,6 +13707,7 @@
    ],
    "9": [
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "1",
       "score": 119.1,
@@ -13901,6 +13958,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "13",
       "score": 164.9,
@@ -14151,6 +14209,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "4",
       "score": 102.0,
@@ -14392,6 +14451,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "14",
       "score": 100.7,
@@ -14633,6 +14693,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "9",
       "score": 78.1,
@@ -14883,6 +14944,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "18",
       "score": 95.5,
@@ -15124,6 +15186,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "21",
       "score": 101.6,
@@ -15367,6 +15430,7 @@
    ],
    "10": [
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "7",
       "score": 101.2,
@@ -15617,6 +15681,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "12",
       "score": 149.5,
@@ -15867,6 +15932,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "22",
       "score": 104.8,
@@ -16108,6 +16174,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "6",
       "score": 104.8,
@@ -16349,6 +16416,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "17",
       "score": 185.2,
@@ -16590,6 +16658,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "11",
       "score": 164.9,
@@ -16831,6 +16900,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "21",
       "score": 91.3,
@@ -17083,6 +17153,7 @@
    ],
    "11": [
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "12",
       "score": 109.9,
@@ -17333,6 +17404,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "20",
       "score": 141.4,
@@ -17574,6 +17646,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "1",
       "score": 110.3,
@@ -17806,6 +17879,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "13",
       "score": 113.7,
@@ -18047,6 +18121,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "4",
       "score": 120.8,
@@ -18288,6 +18363,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "14",
       "score": 98.8,
@@ -18538,6 +18614,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "9",
       "score": 91.9,
@@ -18790,6 +18867,7 @@
    ],
    "12": [
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "7",
       "score": 127.9,
@@ -19031,6 +19109,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "6",
       "score": 139.1,
@@ -19263,6 +19342,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "17",
       "score": 90.3,
@@ -19504,6 +19584,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "11",
       "score": 103.1,
@@ -19745,6 +19826,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "21",
       "score": 109.1,
@@ -19995,6 +20077,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "18",
       "score": 71.8,
@@ -20245,6 +20328,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "9",
       "score": 179.5,
@@ -20497,6 +20581,7 @@
    ],
    "13": [
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "6",
       "score": 84.8,
@@ -20738,6 +20823,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "22",
       "score": 97.4,
@@ -20979,6 +21065,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "12",
       "score": 88.6,
@@ -21220,6 +21307,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "20",
       "score": 130.1,
@@ -21470,6 +21558,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "1",
       "score": 97.4,
@@ -21711,6 +21800,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "13",
       "score": 135.3,
@@ -21961,6 +22051,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "4",
       "score": 110.4,
@@ -22213,6 +22304,7 @@
    ],
    "14": [
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "7",
       "score": 102.5,
@@ -22463,6 +22555,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "11",
       "score": 149.1,
@@ -22695,6 +22788,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "21",
       "score": 101.7,
@@ -22936,6 +23030,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "18",
       "score": 112.8,
@@ -23177,6 +23272,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "9",
       "score": 70.9,
@@ -23427,6 +23523,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "14",
       "score": 144.9,
@@ -23659,6 +23756,7 @@
      }
     },
     {
+     "bracket": "NONE",
      "home": {
       "team_id": "4",
       "score": 83.7,
@@ -23899,14 +23997,27 @@
       "bench_pts": 44.5
      }
     }
-   ],
-   "15": [
-    {
-     "home": {
-      "team_id": "1",
-      "score": 128.6,
-      "projected": 113.41,
-      "top_starter": {
+   ]
+  },
+  "byes": {},
+  "playoffs": false,
+  "upcoming": [
+   {
+    "bracket": "WINNERS_BRACKET",
+    "home": {
+     "team_id": "1",
+     "score": 128.6,
+     "projected": 113.41,
+     "top_starter": {
+      "name": "Tetairoa McMillan",
+      "pos": "WR",
+      "slot": "WR",
+      "pts": 35.5,
+      "proj": 12.55,
+      "injury": null
+     },
+     "starters": [
+      {
        "name": "Tetairoa McMillan",
        "pos": "WR",
        "slot": "WR",
@@ -23914,114 +24025,114 @@
        "proj": 12.55,
        "injury": null
       },
-      "starters": [
-       {
-        "name": "Tetairoa McMillan",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 35.5,
-        "proj": 12.55,
-        "injury": null
-       },
-       {
-        "name": "Ja'Marr Chase",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 23.5,
-        "proj": 17.39,
-        "injury": null
-       },
-       {
-        "name": "Sam Darnold",
-        "pos": "QB",
-        "slot": "QB",
-        "pts": 19.8,
-        "proj": 16.19,
-        "injury": null
-       },
-       {
-        "name": "Packers D/ST",
-        "pos": "D/ST",
-        "slot": "D/ST",
-        "pts": 16.3,
-        "proj": 12.99,
-        "injury": null
-       },
-       {
-        "name": "Rome Odunze",
-        "pos": "WR",
-        "slot": "RB/WR/TE",
-        "pts": 13.5,
-        "proj": 10.97,
-        "injury": null
-       },
-       {
-        "name": "Javonte Williams",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 8.0,
-        "proj": 13.11,
-        "injury": null
-       },
-       {
-        "name": "Trey Smack",
-        "pos": "K",
-        "slot": "K",
-        "pts": 5.0,
-        "proj": 9.66,
-        "injury": null
-       },
-       {
-        "name": "Cade Otton",
-        "pos": "TE",
-        "slot": "TE",
-        "pts": 4.0,
-        "proj": 7.39,
-        "injury": null
-       },
-       {
-        "name": "Jaylen Warren",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 3.0,
-        "proj": 13.16,
-        "injury": null
-       }
-      ],
-      "bench": [
-       {
-        "name": "Chris Olave",
-        "pos": "WR",
-        "slot": "BE",
-        "pts": 21.5,
-        "proj": 11.29,
-        "injury": null
-       },
-       {
-        "name": "Kyle Monangai",
-        "pos": "RB",
-        "slot": "BE",
-        "pts": 11.5,
-        "proj": 7.76,
-        "injury": null
-       },
-       {
-        "name": "Jared Goff",
-        "pos": "QB",
-        "slot": "BE",
-        "pts": 9.4,
-        "proj": 17.16,
-        "injury": null
-       }
-      ],
-      "ir": [],
-      "bench_pts": 42.4
+      {
+       "name": "Ja'Marr Chase",
+       "pos": "WR",
+       "slot": "WR",
+       "pts": 23.5,
+       "proj": 17.39,
+       "injury": null
+      },
+      {
+       "name": "Sam Darnold",
+       "pos": "QB",
+       "slot": "QB",
+       "pts": 19.8,
+       "proj": 16.19,
+       "injury": null
+      },
+      {
+       "name": "Packers D/ST",
+       "pos": "D/ST",
+       "slot": "D/ST",
+       "pts": 16.3,
+       "proj": 12.99,
+       "injury": null
+      },
+      {
+       "name": "Rome Odunze",
+       "pos": "WR",
+       "slot": "RB/WR/TE",
+       "pts": 13.5,
+       "proj": 10.97,
+       "injury": null
+      },
+      {
+       "name": "Javonte Williams",
+       "pos": "RB",
+       "slot": "RB",
+       "pts": 8.0,
+       "proj": 13.11,
+       "injury": null
+      },
+      {
+       "name": "Trey Smack",
+       "pos": "K",
+       "slot": "K",
+       "pts": 5.0,
+       "proj": 9.66,
+       "injury": null
+      },
+      {
+       "name": "Cade Otton",
+       "pos": "TE",
+       "slot": "TE",
+       "pts": 4.0,
+       "proj": 7.39,
+       "injury": null
+      },
+      {
+       "name": "Jaylen Warren",
+       "pos": "RB",
+       "slot": "RB",
+       "pts": 3.0,
+       "proj": 13.16,
+       "injury": null
+      }
+     ],
+     "bench": [
+      {
+       "name": "Chris Olave",
+       "pos": "WR",
+       "slot": "BE",
+       "pts": 21.5,
+       "proj": 11.29,
+       "injury": null
+      },
+      {
+       "name": "Kyle Monangai",
+       "pos": "RB",
+       "slot": "BE",
+       "pts": 11.5,
+       "proj": 7.76,
+       "injury": null
+      },
+      {
+       "name": "Jared Goff",
+       "pos": "QB",
+       "slot": "BE",
+       "pts": 9.4,
+       "proj": 17.16,
+       "injury": null
+      }
+     ],
+     "ir": [],
+     "bench_pts": 42.4
+    },
+    "away": {
+     "team_id": "7",
+     "score": 94.5,
+     "projected": 105.34,
+     "top_starter": {
+      "name": "Matthew Stafford",
+      "pos": "QB",
+      "slot": "QB",
+      "pts": 20.0,
+      "proj": 17.98,
+      "injury": null
      },
-     "away": {
-      "team_id": "7",
-      "score": 94.5,
-      "projected": 105.34,
-      "top_starter": {
+     "starters": [
+      {
        "name": "Matthew Stafford",
        "pos": "QB",
        "slot": "QB",
@@ -24029,125 +24140,126 @@
        "proj": 17.98,
        "injury": null
       },
-      "starters": [
-       {
-        "name": "Matthew Stafford",
-        "pos": "QB",
-        "slot": "QB",
-        "pts": 20.0,
-        "proj": 17.98,
-        "injury": null
-       },
-       {
-        "name": "Garrett Wilson",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 16.0,
-        "proj": 10.25,
-        "injury": null
-       },
-       {
-        "name": "Steelers D/ST",
-        "pos": "D/ST",
-        "slot": "D/ST",
-        "pts": 16.0,
-        "proj": 13.53,
-        "injury": null
-       },
-       {
-        "name": "Bijan Robinson",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 9.5,
-        "proj": 16.02,
-        "injury": "QUESTIONABLE"
-       },
-       {
-        "name": "Stefon Diggs",
-        "pos": "WR",
-        "slot": "RB/WR/TE",
-        "pts": 9.5,
-        "proj": 8.34,
-        "injury": null
-       },
-       {
-        "name": "Travis Kelce",
-        "pos": "TE",
-        "slot": "TE",
-        "pts": 8.5,
-        "proj": 9.0,
-        "injury": null
-       },
-       {
-        "name": "Aaron Jones Sr.",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 7.0,
-        "proj": 8.14,
-        "injury": null
-       },
-       {
-        "name": "Will Reichard",
-        "pos": "K",
-        "slot": "K",
-        "pts": 7.0,
-        "proj": 10.25,
-        "injury": null
-       },
-       {
-        "name": "Drake London",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 1.0,
-        "proj": 11.83,
-        "injury": "QUESTIONABLE"
-       }
-      ],
-      "bench": [
-       {
-        "name": "Justin Herbert",
-        "pos": "QB",
-        "slot": "BE",
-        "pts": 23.6,
-        "proj": 14.54,
-        "injury": null
-       },
-       {
-        "name": "Tyler Allgeier",
-        "pos": "RB",
-        "slot": "BE",
-        "pts": 4.5,
-        "proj": 10.41,
-        "injury": null
-       },
-       {
-        "name": "Jordan Mason",
-        "pos": "RB",
-        "slot": "BE",
-        "pts": 2.5,
-        "proj": 7.62,
-        "injury": null
-       }
-      ],
-      "ir": [
-       {
-        "name": "Jeremiyah Love",
-        "pos": "RB",
-        "slot": "IR",
-        "pts": 0.0,
-        "proj": 0.0,
-        "injury": "INJURY_RESERVE"
-       }
-      ],
-      "bench_pts": 30.6
-     }
-    },
-    {
-     "home": {
-      "team_id": "13",
-      "score": 129.4,
-      "projected": 126.67,
-      "top_starter": {
+      {
+       "name": "Garrett Wilson",
+       "pos": "WR",
+       "slot": "WR",
+       "pts": 16.0,
+       "proj": 10.25,
+       "injury": null
+      },
+      {
+       "name": "Steelers D/ST",
+       "pos": "D/ST",
+       "slot": "D/ST",
+       "pts": 16.0,
+       "proj": 13.53,
+       "injury": null
+      },
+      {
+       "name": "Bijan Robinson",
+       "pos": "RB",
+       "slot": "RB",
+       "pts": 9.5,
+       "proj": 16.02,
+       "injury": "QUESTIONABLE"
+      },
+      {
+       "name": "Stefon Diggs",
+       "pos": "WR",
+       "slot": "RB/WR/TE",
+       "pts": 9.5,
+       "proj": 8.34,
+       "injury": null
+      },
+      {
+       "name": "Travis Kelce",
+       "pos": "TE",
+       "slot": "TE",
+       "pts": 8.5,
+       "proj": 9.0,
+       "injury": null
+      },
+      {
+       "name": "Aaron Jones Sr.",
+       "pos": "RB",
+       "slot": "RB",
+       "pts": 7.0,
+       "proj": 8.14,
+       "injury": null
+      },
+      {
+       "name": "Will Reichard",
+       "pos": "K",
+       "slot": "K",
+       "pts": 7.0,
+       "proj": 10.25,
+       "injury": null
+      },
+      {
+       "name": "Drake London",
+       "pos": "WR",
+       "slot": "WR",
+       "pts": 1.0,
+       "proj": 11.83,
+       "injury": "QUESTIONABLE"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Justin Herbert",
+       "pos": "QB",
+       "slot": "BE",
+       "pts": 23.6,
+       "proj": 14.54,
+       "injury": null
+      },
+      {
+       "name": "Tyler Allgeier",
+       "pos": "RB",
+       "slot": "BE",
+       "pts": 4.5,
+       "proj": 10.41,
+       "injury": null
+      },
+      {
+       "name": "Jordan Mason",
+       "pos": "RB",
+       "slot": "BE",
+       "pts": 2.5,
+       "proj": 7.62,
+       "injury": null
+      }
+     ],
+     "ir": [
+      {
+       "name": "Jeremiyah Love",
+       "pos": "RB",
+       "slot": "IR",
+       "pts": 0.0,
+       "proj": 0.0,
+       "injury": "INJURY_RESERVE"
+      }
+     ],
+     "bench_pts": 30.6
+    }
+   },
+   {
+    "bracket": "WINNERS_BRACKET",
+    "home": {
+     "team_id": "13",
+     "score": 129.4,
+     "projected": 126.67,
+     "top_starter": {
+      "name": "Jordan Love",
+      "pos": "QB",
+      "slot": "QB",
+      "pts": 29.2,
+      "proj": 21.98,
+      "injury": null
+     },
+     "starters": [
+      {
        "name": "Jordan Love",
        "pos": "QB",
        "slot": "QB",
@@ -24155,123 +24267,123 @@
        "proj": 21.98,
        "injury": null
       },
-      "starters": [
-       {
-        "name": "Jordan Love",
-        "pos": "QB",
-        "slot": "QB",
-        "pts": 29.2,
-        "proj": 21.98,
-        "injury": null
-       },
-       {
-        "name": "Kenneth Walker III",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 24.5,
-        "proj": 19.98,
-        "injury": null
-       },
-       {
-        "name": "Sean Tucker",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 21.0,
-        "proj": 13.6,
-        "injury": null
-       },
-       {
-        "name": "Chiefs D/ST",
-        "pos": "D/ST",
-        "slot": "D/ST",
-        "pts": 14.2,
-        "proj": 14.6,
-        "injury": null
-       },
-       {
-        "name": "Konata Mumpfield",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 14.0,
-        "proj": 8.4,
-        "injury": null
-       },
-       {
-        "name": "George Kittle",
-        "pos": "TE",
-        "slot": "TE",
-        "pts": 12.0,
-        "proj": 12.0,
-        "injury": null
-       },
-       {
-        "name": "Deebo Samuel Sr.",
-        "pos": "WR",
-        "slot": "RB/WR/TE",
-        "pts": 8.0,
-        "proj": 11.55,
-        "injury": "QUESTIONABLE"
-       },
-       {
-        "name": "Carnell Tate",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 4.5,
-        "proj": 13.73,
-        "injury": "QUESTIONABLE"
-       },
-       {
-        "name": "Drew Stevens",
-        "pos": "K",
-        "slot": "K",
-        "pts": 2.0,
-        "proj": 10.83,
-        "injury": "INJURY_RESERVE"
-       }
-      ],
-      "bench": [
-       {
-        "name": "Raheim Sanders",
-        "pos": "RB",
-        "slot": "BE",
-        "pts": 10.0,
-        "proj": 9.88,
-        "injury": null
-       },
-       {
-        "name": "C.J. Stroud",
-        "pos": "QB",
-        "slot": "BE",
-        "pts": 9.8,
-        "proj": 16.43,
-        "injury": null
-       },
-       {
-        "name": "Denzel Boston",
-        "pos": "WR",
-        "slot": "BE",
-        "pts": 1.5,
-        "proj": 8.58,
-        "injury": null
-       }
-      ],
-      "ir": [
-       {
-        "name": "Bucky Irving",
-        "pos": "RB",
-        "slot": "IR",
-        "pts": 0.0,
-        "proj": 0.0,
-        "injury": "QUESTIONABLE"
-       }
-      ],
-      "bench_pts": 21.3
+      {
+       "name": "Kenneth Walker III",
+       "pos": "RB",
+       "slot": "RB",
+       "pts": 24.5,
+       "proj": 19.98,
+       "injury": null
+      },
+      {
+       "name": "Sean Tucker",
+       "pos": "RB",
+       "slot": "RB",
+       "pts": 21.0,
+       "proj": 13.6,
+       "injury": null
+      },
+      {
+       "name": "Chiefs D/ST",
+       "pos": "D/ST",
+       "slot": "D/ST",
+       "pts": 14.2,
+       "proj": 14.6,
+       "injury": null
+      },
+      {
+       "name": "Konata Mumpfield",
+       "pos": "WR",
+       "slot": "WR",
+       "pts": 14.0,
+       "proj": 8.4,
+       "injury": null
+      },
+      {
+       "name": "George Kittle",
+       "pos": "TE",
+       "slot": "TE",
+       "pts": 12.0,
+       "proj": 12.0,
+       "injury": null
+      },
+      {
+       "name": "Deebo Samuel Sr.",
+       "pos": "WR",
+       "slot": "RB/WR/TE",
+       "pts": 8.0,
+       "proj": 11.55,
+       "injury": "QUESTIONABLE"
+      },
+      {
+       "name": "Carnell Tate",
+       "pos": "WR",
+       "slot": "WR",
+       "pts": 4.5,
+       "proj": 13.73,
+       "injury": "QUESTIONABLE"
+      },
+      {
+       "name": "Drew Stevens",
+       "pos": "K",
+       "slot": "K",
+       "pts": 2.0,
+       "proj": 10.83,
+       "injury": "INJURY_RESERVE"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Raheim Sanders",
+       "pos": "RB",
+       "slot": "BE",
+       "pts": 10.0,
+       "proj": 9.88,
+       "injury": null
+      },
+      {
+       "name": "C.J. Stroud",
+       "pos": "QB",
+       "slot": "BE",
+       "pts": 9.8,
+       "proj": 16.43,
+       "injury": null
+      },
+      {
+       "name": "Denzel Boston",
+       "pos": "WR",
+       "slot": "BE",
+       "pts": 1.5,
+       "proj": 8.58,
+       "injury": null
+      }
+     ],
+     "ir": [
+      {
+       "name": "Bucky Irving",
+       "pos": "RB",
+       "slot": "IR",
+       "pts": 0.0,
+       "proj": 0.0,
+       "injury": "QUESTIONABLE"
+      }
+     ],
+     "bench_pts": 21.3
+    },
+    "away": {
+     "team_id": "12",
+     "score": 124.4,
+     "projected": 115.25,
+     "top_starter": {
+      "name": "Jahmyr Gibbs",
+      "pos": "RB",
+      "slot": "RB",
+      "pts": 31.5,
+      "proj": 20.61,
+      "injury": null
      },
-     "away": {
-      "team_id": "12",
-      "score": 124.4,
-      "projected": 115.25,
-      "top_starter": {
+     "starters": [
+      {
        "name": "Jahmyr Gibbs",
        "pos": "RB",
        "slot": "RB",
@@ -24279,125 +24391,126 @@
        "proj": 20.61,
        "injury": null
       },
-      "starters": [
-       {
-        "name": "Jahmyr Gibbs",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 31.5,
-        "proj": 20.61,
-        "injury": null
-       },
-       {
-        "name": "Joe Burrow",
-        "pos": "QB",
-        "slot": "QB",
-        "pts": 18.4,
-        "proj": 25.25,
-        "injury": null
-       },
-       {
-        "name": "Tommy Tremble",
-        "pos": "TE",
-        "slot": "TE",
-        "pts": 15.0,
-        "proj": 6.55,
-        "injury": null
-       },
-       {
-        "name": "Mike Evans",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 14.5,
-        "proj": 11.79,
-        "injury": "QUESTIONABLE"
-       },
-       {
-        "name": "Buccaneers D/ST",
-        "pos": "D/ST",
-        "slot": "D/ST",
-        "pts": 12.5,
-        "proj": 13.76,
-        "injury": null
-       },
-       {
-        "name": "Jake Bates",
-        "pos": "K",
-        "slot": "K",
-        "pts": 12.0,
-        "proj": 8.59,
-        "injury": null
-       },
-       {
-        "name": "DK Metcalf",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 9.0,
-        "proj": 9.12,
-        "injury": null
-       },
-       {
-        "name": "Dylan Sampson",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 6.0,
-        "proj": 8.76,
-        "injury": null
-       },
-       {
-        "name": "Breece Hall",
-        "pos": "RB",
-        "slot": "RB/WR/TE",
-        "pts": 5.5,
-        "proj": 10.82,
-        "injury": null
-       }
-      ],
-      "bench": [
-       {
-        "name": "Emeka Egbuka",
-        "pos": "WR",
-        "slot": "BE",
-        "pts": 3.0,
-        "proj": 9.7,
-        "injury": null
-       },
-       {
-        "name": "Josh Downs",
-        "pos": "WR",
-        "slot": "BE",
-        "pts": 0.5,
-        "proj": 7.84,
-        "injury": null
-       },
-       {
-        "name": "Brandon Aiyuk",
-        "pos": "WR",
-        "slot": "BE",
-        "pts": 0.0,
-        "proj": 0.0,
-        "injury": null
-       }
-      ],
-      "ir": [
-       {
-        "name": "Quinshon Judkins",
-        "pos": "RB",
-        "slot": "IR",
-        "pts": 0.0,
-        "proj": 0.0,
-        "injury": "QUESTIONABLE"
-       }
-      ],
-      "bench_pts": 3.5
-     }
-    },
-    {
-     "home": {
-      "team_id": "14",
-      "score": 128.4,
-      "projected": 111.57,
-      "top_starter": {
+      {
+       "name": "Joe Burrow",
+       "pos": "QB",
+       "slot": "QB",
+       "pts": 18.4,
+       "proj": 25.25,
+       "injury": null
+      },
+      {
+       "name": "Tommy Tremble",
+       "pos": "TE",
+       "slot": "TE",
+       "pts": 15.0,
+       "proj": 6.55,
+       "injury": null
+      },
+      {
+       "name": "Mike Evans",
+       "pos": "WR",
+       "slot": "WR",
+       "pts": 14.5,
+       "proj": 11.79,
+       "injury": "QUESTIONABLE"
+      },
+      {
+       "name": "Buccaneers D/ST",
+       "pos": "D/ST",
+       "slot": "D/ST",
+       "pts": 12.5,
+       "proj": 13.76,
+       "injury": null
+      },
+      {
+       "name": "Jake Bates",
+       "pos": "K",
+       "slot": "K",
+       "pts": 12.0,
+       "proj": 8.59,
+       "injury": null
+      },
+      {
+       "name": "DK Metcalf",
+       "pos": "WR",
+       "slot": "WR",
+       "pts": 9.0,
+       "proj": 9.12,
+       "injury": null
+      },
+      {
+       "name": "Dylan Sampson",
+       "pos": "RB",
+       "slot": "RB",
+       "pts": 6.0,
+       "proj": 8.76,
+       "injury": null
+      },
+      {
+       "name": "Breece Hall",
+       "pos": "RB",
+       "slot": "RB/WR/TE",
+       "pts": 5.5,
+       "proj": 10.82,
+       "injury": null
+      }
+     ],
+     "bench": [
+      {
+       "name": "Emeka Egbuka",
+       "pos": "WR",
+       "slot": "BE",
+       "pts": 3.0,
+       "proj": 9.7,
+       "injury": null
+      },
+      {
+       "name": "Josh Downs",
+       "pos": "WR",
+       "slot": "BE",
+       "pts": 0.5,
+       "proj": 7.84,
+       "injury": null
+      },
+      {
+       "name": "Brandon Aiyuk",
+       "pos": "WR",
+       "slot": "BE",
+       "pts": 0.0,
+       "proj": 0.0,
+       "injury": null
+      }
+     ],
+     "ir": [
+      {
+       "name": "Quinshon Judkins",
+       "pos": "RB",
+       "slot": "IR",
+       "pts": 0.0,
+       "proj": 0.0,
+       "injury": "QUESTIONABLE"
+      }
+     ],
+     "bench_pts": 3.5
+    }
+   },
+   {
+    "bracket": "LOSERS_CONSOLATION_LADDER",
+    "home": {
+     "team_id": "14",
+     "score": 128.4,
+     "projected": 111.57,
+     "top_starter": {
+      "name": "Caleb Williams",
+      "pos": "QB",
+      "slot": "QB",
+      "pts": 33.7,
+      "proj": 17.85,
+      "injury": null
+     },
+     "starters": [
+      {
        "name": "Caleb Williams",
        "pos": "QB",
        "slot": "QB",
@@ -24405,114 +24518,114 @@
        "proj": 17.85,
        "injury": null
       },
-      "starters": [
-       {
-        "name": "Caleb Williams",
-        "pos": "QB",
-        "slot": "QB",
-        "pts": 33.7,
-        "proj": 17.85,
-        "injury": null
-       },
-       {
-        "name": "Josh Jacobs",
-        "pos": "RB",
-        "slot": "RB/WR/TE",
-        "pts": 17.5,
-        "proj": 15.24,
-        "injury": "QUESTIONABLE"
-       },
-       {
-        "name": "Harold Fannin Jr.",
-        "pos": "TE",
-        "slot": "TE",
-        "pts": 15.5,
-        "proj": 9.4,
-        "injury": null
-       },
-       {
-        "name": "D'Andre Swift",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 14.0,
-        "proj": 11.98,
-        "injury": null
-       },
-       {
-        "name": "James Cook III",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 13.0,
-        "proj": 17.26,
-        "injury": null
-       },
-       {
-        "name": "Jameson Williams",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 11.0,
-        "proj": 9.22,
-        "injury": null
-       },
-       {
-        "name": "Tyler Bass",
-        "pos": "K",
-        "slot": "K",
-        "pts": 10.0,
-        "proj": 9.46,
-        "injury": null
-       },
-       {
-        "name": "Vikings D/ST",
-        "pos": "D/ST",
-        "slot": "D/ST",
-        "pts": 9.7,
-        "proj": 11.31,
-        "injury": null
-       },
-       {
-        "name": "KC Concepcion",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 4.0,
-        "proj": 9.85,
-        "injury": null
-       }
-      ],
-      "bench": [
-       {
-        "name": "Kirk Cousins",
-        "pos": "QB",
-        "slot": "BE",
-        "pts": 23.2,
-        "proj": 15.91,
-        "injury": null
-       },
-       {
-        "name": "Kyren Williams",
-        "pos": "RB",
-        "slot": "BE",
-        "pts": 12.5,
-        "proj": 12.72,
-        "injury": null
-       },
-       {
-        "name": "Treylon Burks",
-        "pos": "WR",
-        "slot": "BE",
-        "pts": 11.5,
-        "proj": 4.22,
-        "injury": "DOUBTFUL"
-       }
-      ],
-      "ir": [],
-      "bench_pts": 47.2
+      {
+       "name": "Josh Jacobs",
+       "pos": "RB",
+       "slot": "RB/WR/TE",
+       "pts": 17.5,
+       "proj": 15.24,
+       "injury": "QUESTIONABLE"
+      },
+      {
+       "name": "Harold Fannin Jr.",
+       "pos": "TE",
+       "slot": "TE",
+       "pts": 15.5,
+       "proj": 9.4,
+       "injury": null
+      },
+      {
+       "name": "D'Andre Swift",
+       "pos": "RB",
+       "slot": "RB",
+       "pts": 14.0,
+       "proj": 11.98,
+       "injury": null
+      },
+      {
+       "name": "James Cook III",
+       "pos": "RB",
+       "slot": "RB",
+       "pts": 13.0,
+       "proj": 17.26,
+       "injury": null
+      },
+      {
+       "name": "Jameson Williams",
+       "pos": "WR",
+       "slot": "WR",
+       "pts": 11.0,
+       "proj": 9.22,
+       "injury": null
+      },
+      {
+       "name": "Tyler Bass",
+       "pos": "K",
+       "slot": "K",
+       "pts": 10.0,
+       "proj": 9.46,
+       "injury": null
+      },
+      {
+       "name": "Vikings D/ST",
+       "pos": "D/ST",
+       "slot": "D/ST",
+       "pts": 9.7,
+       "proj": 11.31,
+       "injury": null
+      },
+      {
+       "name": "KC Concepcion",
+       "pos": "WR",
+       "slot": "WR",
+       "pts": 4.0,
+       "proj": 9.85,
+       "injury": null
+      }
+     ],
+     "bench": [
+      {
+       "name": "Kirk Cousins",
+       "pos": "QB",
+       "slot": "BE",
+       "pts": 23.2,
+       "proj": 15.91,
+       "injury": null
+      },
+      {
+       "name": "Kyren Williams",
+       "pos": "RB",
+       "slot": "BE",
+       "pts": 12.5,
+       "proj": 12.72,
+       "injury": null
+      },
+      {
+       "name": "Treylon Burks",
+       "pos": "WR",
+       "slot": "BE",
+       "pts": 11.5,
+       "proj": 4.22,
+       "injury": "DOUBTFUL"
+      }
+     ],
+     "ir": [],
+     "bench_pts": 47.2
+    },
+    "away": {
+     "team_id": "9",
+     "score": 99.7,
+     "projected": 103.64,
+     "top_starter": {
+      "name": "Bryce Young",
+      "pos": "QB",
+      "slot": "QB",
+      "pts": 35.0,
+      "proj": 18.0,
+      "injury": null
      },
-     "away": {
-      "team_id": "9",
-      "score": 99.7,
-      "projected": 103.64,
-      "top_starter": {
+     "starters": [
+      {
        "name": "Bryce Young",
        "pos": "QB",
        "slot": "QB",
@@ -24520,125 +24633,126 @@
        "proj": 18.0,
        "injury": null
       },
-      "starters": [
-       {
-        "name": "Bryce Young",
-        "pos": "QB",
-        "slot": "QB",
-        "pts": 35.0,
-        "proj": 18.0,
-        "injury": null
-       },
-       {
-        "name": "DeVonta Smith",
-        "pos": "WR",
-        "slot": "RB/WR/TE",
-        "pts": 19.0,
-        "proj": 11.97,
-        "injury": "QUESTIONABLE"
-       },
-       {
-        "name": "49ers D/ST",
-        "pos": "D/ST",
-        "slot": "D/ST",
-        "pts": 15.7,
-        "proj": 15.15,
-        "injury": null
-       },
-       {
-        "name": "T.J. Hockenson",
-        "pos": "TE",
-        "slot": "TE",
-        "pts": 12.0,
-        "proj": 8.78,
-        "injury": null
-       },
-       {
-        "name": "Jonathan Taylor",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 6.5,
-        "proj": 17.45,
-        "injury": null
-       },
-       {
-        "name": "Adonai Mitchell",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 6.0,
-        "proj": 8.06,
-        "injury": null
-       },
-       {
-        "name": "Spencer Shrader",
-        "pos": "K",
-        "slot": "K",
-        "pts": 2.0,
-        "proj": 11.54,
-        "injury": null
-       },
-       {
-        "name": "Austin Ekeler",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 2.0,
-        "proj": 5.61,
-        "injury": null
-       },
-       {
-        "name": "Ted Hurst III",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 1.5,
-        "proj": 7.08,
-        "injury": null
-       }
-      ],
-      "bench": [
-       {
-        "name": "Joe Milton III",
-        "pos": "QB",
-        "slot": "BE",
-        "pts": 25.6,
-        "proj": 10.97,
-        "injury": "DOUBTFUL"
-       },
-       {
-        "name": "Caleb Douglas",
-        "pos": "WR",
-        "slot": "BE",
-        "pts": 2.5,
-        "proj": 8.5,
-        "injury": null
-       },
-       {
-        "name": "Samaje Perine",
-        "pos": "RB",
-        "slot": "BE",
-        "pts": 2.0,
-        "proj": 6.65,
-        "injury": null
-       }
-      ],
-      "ir": [
-       {
-        "name": "Davante Adams",
-        "pos": "WR",
-        "slot": "IR",
-        "pts": 0.0,
-        "proj": 0.0,
-        "injury": "INJURY_RESERVE"
-       }
-      ],
-      "bench_pts": 30.1
-     }
-    },
-    {
-     "home": {
-      "team_id": "18",
-      "score": 116.0,
-      "projected": 107.75,
-      "top_starter": {
+      {
+       "name": "DeVonta Smith",
+       "pos": "WR",
+       "slot": "RB/WR/TE",
+       "pts": 19.0,
+       "proj": 11.97,
+       "injury": "QUESTIONABLE"
+      },
+      {
+       "name": "49ers D/ST",
+       "pos": "D/ST",
+       "slot": "D/ST",
+       "pts": 15.7,
+       "proj": 15.15,
+       "injury": null
+      },
+      {
+       "name": "T.J. Hockenson",
+       "pos": "TE",
+       "slot": "TE",
+       "pts": 12.0,
+       "proj": 8.78,
+       "injury": null
+      },
+      {
+       "name": "Jonathan Taylor",
+       "pos": "RB",
+       "slot": "RB",
+       "pts": 6.5,
+       "proj": 17.45,
+       "injury": null
+      },
+      {
+       "name": "Adonai Mitchell",
+       "pos": "WR",
+       "slot": "WR",
+       "pts": 6.0,
+       "proj": 8.06,
+       "injury": null
+      },
+      {
+       "name": "Spencer Shrader",
+       "pos": "K",
+       "slot": "K",
+       "pts": 2.0,
+       "proj": 11.54,
+       "injury": null
+      },
+      {
+       "name": "Austin Ekeler",
+       "pos": "RB",
+       "slot": "RB",
+       "pts": 2.0,
+       "proj": 5.61,
+       "injury": null
+      },
+      {
+       "name": "Ted Hurst III",
+       "pos": "WR",
+       "slot": "WR",
+       "pts": 1.5,
+       "proj": 7.08,
+       "injury": null
+      }
+     ],
+     "bench": [
+      {
+       "name": "Joe Milton III",
+       "pos": "QB",
+       "slot": "BE",
+       "pts": 25.6,
+       "proj": 10.97,
+       "injury": "DOUBTFUL"
+      },
+      {
+       "name": "Caleb Douglas",
+       "pos": "WR",
+       "slot": "BE",
+       "pts": 2.5,
+       "proj": 8.5,
+       "injury": null
+      },
+      {
+       "name": "Samaje Perine",
+       "pos": "RB",
+       "slot": "BE",
+       "pts": 2.0,
+       "proj": 6.65,
+       "injury": null
+      }
+     ],
+     "ir": [
+      {
+       "name": "Davante Adams",
+       "pos": "WR",
+       "slot": "IR",
+       "pts": 0.0,
+       "proj": 0.0,
+       "injury": "INJURY_RESERVE"
+      }
+     ],
+     "bench_pts": 30.1
+    }
+   },
+   {
+    "bracket": "LOSERS_CONSOLATION_LADDER",
+    "home": {
+     "team_id": "18",
+     "score": 116.0,
+     "projected": 107.75,
+     "top_starter": {
+      "name": "DJ Moore",
+      "pos": "WR",
+      "slot": "WR",
+      "pts": 28.0,
+      "proj": 10.68,
+      "injury": null
+     },
+     "starters": [
+      {
        "name": "DJ Moore",
        "pos": "WR",
        "slot": "WR",
@@ -24646,114 +24760,114 @@
        "proj": 10.68,
        "injury": null
       },
-      "starters": [
-       {
-        "name": "DJ Moore",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 28.0,
-        "proj": 10.68,
-        "injury": null
-       },
-       {
-        "name": "Bo Nix",
-        "pos": "QB",
-        "slot": "QB",
-        "pts": 25.6,
-        "proj": 20.02,
-        "injury": null
-       },
-       {
-        "name": "Cam Skattebo",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 19.5,
-        "proj": 8.17,
-        "injury": null
-       },
-       {
-        "name": "Trey McBride",
-        "pos": "TE",
-        "slot": "TE",
-        "pts": 10.0,
-        "proj": 12.17,
-        "injury": null
-       },
-       {
-        "name": "Jason Sanders",
-        "pos": "K",
-        "slot": "K",
-        "pts": 10.0,
-        "proj": 13.2,
-        "injury": null
-       },
-       {
-        "name": "RJ Harvey",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 8.0,
-        "proj": 8.72,
-        "injury": null
-       },
-       {
-        "name": "Bills D/ST",
-        "pos": "D/ST",
-        "slot": "D/ST",
-        "pts": 6.9,
-        "proj": 11.16,
-        "injury": null
-       },
-       {
-        "name": "Amon-Ra St. Brown",
-        "pos": "WR",
-        "slot": "RB/WR/TE",
-        "pts": 5.5,
-        "proj": 14.08,
-        "injury": "QUESTIONABLE"
-       },
-       {
-        "name": "Ladd McConkey",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 2.5,
-        "proj": 9.55,
-        "injury": null
-       }
-      ],
-      "bench": [
-       {
-        "name": "Jordan Addison",
-        "pos": "WR",
-        "slot": "BE",
-        "pts": 19.5,
-        "proj": 6.83,
-        "injury": null
-       },
-       {
-        "name": "Rashee Rice",
-        "pos": "WR",
-        "slot": "BE",
-        "pts": 1.0,
-        "proj": 7.49,
-        "injury": null
-       },
-       {
-        "name": "Chig Okonkwo",
-        "pos": "TE",
-        "slot": "BE",
-        "pts": 0.5,
-        "proj": 6.89,
-        "injury": null
-       }
-      ],
-      "ir": [],
-      "bench_pts": 21.0
+      {
+       "name": "Bo Nix",
+       "pos": "QB",
+       "slot": "QB",
+       "pts": 25.6,
+       "proj": 20.02,
+       "injury": null
+      },
+      {
+       "name": "Cam Skattebo",
+       "pos": "RB",
+       "slot": "RB",
+       "pts": 19.5,
+       "proj": 8.17,
+       "injury": null
+      },
+      {
+       "name": "Trey McBride",
+       "pos": "TE",
+       "slot": "TE",
+       "pts": 10.0,
+       "proj": 12.17,
+       "injury": null
+      },
+      {
+       "name": "Jason Sanders",
+       "pos": "K",
+       "slot": "K",
+       "pts": 10.0,
+       "proj": 13.2,
+       "injury": null
+      },
+      {
+       "name": "RJ Harvey",
+       "pos": "RB",
+       "slot": "RB",
+       "pts": 8.0,
+       "proj": 8.72,
+       "injury": null
+      },
+      {
+       "name": "Bills D/ST",
+       "pos": "D/ST",
+       "slot": "D/ST",
+       "pts": 6.9,
+       "proj": 11.16,
+       "injury": null
+      },
+      {
+       "name": "Amon-Ra St. Brown",
+       "pos": "WR",
+       "slot": "RB/WR/TE",
+       "pts": 5.5,
+       "proj": 14.08,
+       "injury": "QUESTIONABLE"
+      },
+      {
+       "name": "Ladd McConkey",
+       "pos": "WR",
+       "slot": "WR",
+       "pts": 2.5,
+       "proj": 9.55,
+       "injury": null
+      }
+     ],
+     "bench": [
+      {
+       "name": "Jordan Addison",
+       "pos": "WR",
+       "slot": "BE",
+       "pts": 19.5,
+       "proj": 6.83,
+       "injury": null
+      },
+      {
+       "name": "Rashee Rice",
+       "pos": "WR",
+       "slot": "BE",
+       "pts": 1.0,
+       "proj": 7.49,
+       "injury": null
+      },
+      {
+       "name": "Chig Okonkwo",
+       "pos": "TE",
+       "slot": "BE",
+       "pts": 0.5,
+       "proj": 6.89,
+       "injury": null
+      }
+     ],
+     "ir": [],
+     "bench_pts": 21.0
+    },
+    "away": {
+     "team_id": "4",
+     "score": 90.4,
+     "projected": 99.05,
+     "top_starter": {
+      "name": "Khalil Shakir",
+      "pos": "WR",
+      "slot": "WR",
+      "pts": 24.5,
+      "proj": 8.92,
+      "injury": null
      },
-     "away": {
-      "team_id": "4",
-      "score": 90.4,
-      "projected": 99.05,
-      "top_starter": {
+     "starters": [
+      {
        "name": "Khalil Shakir",
        "pos": "WR",
        "slot": "WR",
@@ -24761,125 +24875,126 @@
        "proj": 8.92,
        "injury": null
       },
-      "starters": [
-       {
-        "name": "Khalil Shakir",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 24.5,
-        "proj": 8.92,
-        "injury": null
-       },
-       {
-        "name": "Kyle Pitts Sr.",
-        "pos": "TE",
-        "slot": "TE",
-        "pts": 15.0,
-        "proj": 5.81,
-        "injury": null
-       },
-       {
-        "name": "Texans D/ST",
-        "pos": "D/ST",
-        "slot": "D/ST",
-        "pts": 14.1,
-        "proj": 12.22,
-        "injury": null
-       },
-       {
-        "name": "Derrick Henry",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 11.5,
-        "proj": 11.73,
-        "injury": null
-       },
-       {
-        "name": "Emanuel Wilson",
-        "pos": "RB",
-        "slot": "RB/WR/TE",
-        "pts": 9.5,
-        "proj": 5.63,
-        "injury": null
-       },
-       {
-        "name": "Omarion Hampton",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 6.0,
-        "proj": 9.93,
-        "injury": null
-       },
-       {
-        "name": "Patrick Mahomes",
-        "pos": "QB",
-        "slot": "QB",
-        "pts": 5.8,
-        "proj": 19.77,
-        "injury": null
-       },
-       {
-        "name": "CeeDee Lamb",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 3.0,
-        "proj": 16.74,
-        "injury": null
-       },
-       {
-        "name": "Chad Ryland",
-        "pos": "K",
-        "slot": "K",
-        "pts": 1.0,
-        "proj": 8.3,
-        "injury": null
-       }
-      ],
-      "bench": [
-       {
-        "name": "Jaylen Waddle",
-        "pos": "WR",
-        "slot": "BE",
-        "pts": 9.5,
-        "proj": 7.24,
-        "injury": null
-       },
-       {
-        "name": "J.K. Dobbins",
-        "pos": "RB",
-        "slot": "BE",
-        "pts": 6.5,
-        "proj": 3.57,
-        "injury": null
-       },
-       {
-        "name": "Corey Kiner",
-        "pos": "RB",
-        "slot": "BE",
-        "pts": 3.0,
-        "proj": 1.52,
-        "injury": null
-       }
-      ],
-      "ir": [
-       {
-        "name": "TreVeyon Henderson",
-        "pos": "RB",
-        "slot": "IR",
-        "pts": 0.0,
-        "proj": 0.0,
-        "injury": "INJURY_RESERVE"
-       }
-      ],
-      "bench_pts": 19.0
-     }
-    },
-    {
-     "home": {
-      "team_id": "20",
-      "score": 144.8,
-      "projected": 123.91,
-      "top_starter": {
+      {
+       "name": "Kyle Pitts Sr.",
+       "pos": "TE",
+       "slot": "TE",
+       "pts": 15.0,
+       "proj": 5.81,
+       "injury": null
+      },
+      {
+       "name": "Texans D/ST",
+       "pos": "D/ST",
+       "slot": "D/ST",
+       "pts": 14.1,
+       "proj": 12.22,
+       "injury": null
+      },
+      {
+       "name": "Derrick Henry",
+       "pos": "RB",
+       "slot": "RB",
+       "pts": 11.5,
+       "proj": 11.73,
+       "injury": null
+      },
+      {
+       "name": "Emanuel Wilson",
+       "pos": "RB",
+       "slot": "RB/WR/TE",
+       "pts": 9.5,
+       "proj": 5.63,
+       "injury": null
+      },
+      {
+       "name": "Omarion Hampton",
+       "pos": "RB",
+       "slot": "RB",
+       "pts": 6.0,
+       "proj": 9.93,
+       "injury": null
+      },
+      {
+       "name": "Patrick Mahomes",
+       "pos": "QB",
+       "slot": "QB",
+       "pts": 5.8,
+       "proj": 19.77,
+       "injury": null
+      },
+      {
+       "name": "CeeDee Lamb",
+       "pos": "WR",
+       "slot": "WR",
+       "pts": 3.0,
+       "proj": 16.74,
+       "injury": null
+      },
+      {
+       "name": "Chad Ryland",
+       "pos": "K",
+       "slot": "K",
+       "pts": 1.0,
+       "proj": 8.3,
+       "injury": null
+      }
+     ],
+     "bench": [
+      {
+       "name": "Jaylen Waddle",
+       "pos": "WR",
+       "slot": "BE",
+       "pts": 9.5,
+       "proj": 7.24,
+       "injury": null
+      },
+      {
+       "name": "J.K. Dobbins",
+       "pos": "RB",
+       "slot": "BE",
+       "pts": 6.5,
+       "proj": 3.57,
+       "injury": null
+      },
+      {
+       "name": "Corey Kiner",
+       "pos": "RB",
+       "slot": "BE",
+       "pts": 3.0,
+       "proj": 1.52,
+       "injury": null
+      }
+     ],
+     "ir": [
+      {
+       "name": "TreVeyon Henderson",
+       "pos": "RB",
+       "slot": "IR",
+       "pts": 0.0,
+       "proj": 0.0,
+       "injury": "INJURY_RESERVE"
+      }
+     ],
+     "bench_pts": 19.0
+    }
+   },
+   {
+    "bracket": "LOSERS_CONSOLATION_LADDER",
+    "home": {
+     "team_id": "20",
+     "score": 144.8,
+     "projected": 123.91,
+     "top_starter": {
+      "name": "Josh Allen",
+      "pos": "QB",
+      "slot": "QB",
+      "pts": 33.2,
+      "proj": 22.12,
+      "injury": null
+     },
+     "starters": [
+      {
        "name": "Josh Allen",
        "pos": "QB",
        "slot": "QB",
@@ -24887,123 +25002,123 @@
        "proj": 22.12,
        "injury": null
       },
-      "starters": [
-       {
-        "name": "Josh Allen",
-        "pos": "QB",
-        "slot": "QB",
-        "pts": 33.2,
-        "proj": 22.12,
-        "injury": null
-       },
-       {
-        "name": "Lions D/ST",
-        "pos": "D/ST",
-        "slot": "D/ST",
-        "pts": 27.6,
-        "proj": 11.93,
-        "injury": null
-       },
-       {
-        "name": "Chuba Hubbard",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 26.5,
-        "proj": 20.19,
-        "injury": null
-       },
-       {
-        "name": "Luther Burden III",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 18.0,
-        "proj": 9.17,
-        "injury": null
-       },
-       {
-        "name": "Jonah Coleman",
-        "pos": "RB",
-        "slot": "RB/WR/TE",
-        "pts": 16.0,
-        "proj": 17.31,
-        "injury": null
-       },
-       {
-        "name": "Evan McPherson",
-        "pos": "K",
-        "slot": "K",
-        "pts": 10.0,
-        "proj": 8.77,
-        "injury": null
-       },
-       {
-        "name": "AJ Barner",
-        "pos": "TE",
-        "slot": "TE",
-        "pts": 6.5,
-        "proj": 6.76,
-        "injury": null
-       },
-       {
-        "name": "Matthew Golden",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 6.0,
-        "proj": 15.34,
-        "injury": null
-       },
-       {
-        "name": "Jacory Croskey-Merritt",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 1.0,
-        "proj": 12.32,
-        "injury": null
-       }
-      ],
-      "bench": [
-       {
-        "name": "Saquon Barkley",
-        "pos": "RB",
-        "slot": "BE",
-        "pts": 5.0,
-        "proj": 6.55,
-        "injury": "QUESTIONABLE"
-       },
-       {
-        "name": "Jakobi Meyers",
-        "pos": "WR",
-        "slot": "BE",
-        "pts": 1.0,
-        "proj": 7.41,
-        "injury": null
-       },
-       {
-        "name": "A.J. Brown",
-        "pos": "WR",
-        "slot": "BE",
-        "pts": 0.0,
-        "proj": 0.0,
-        "injury": "INJURY_RESERVE"
-       }
-      ],
-      "ir": [
-       {
-        "name": "Colston Loveland",
-        "pos": "TE",
-        "slot": "IR",
-        "pts": 0.0,
-        "proj": 0.0,
-        "injury": "QUESTIONABLE"
-       }
-      ],
-      "bench_pts": 6.0
+      {
+       "name": "Lions D/ST",
+       "pos": "D/ST",
+       "slot": "D/ST",
+       "pts": 27.6,
+       "proj": 11.93,
+       "injury": null
+      },
+      {
+       "name": "Chuba Hubbard",
+       "pos": "RB",
+       "slot": "RB",
+       "pts": 26.5,
+       "proj": 20.19,
+       "injury": null
+      },
+      {
+       "name": "Luther Burden III",
+       "pos": "WR",
+       "slot": "WR",
+       "pts": 18.0,
+       "proj": 9.17,
+       "injury": null
+      },
+      {
+       "name": "Jonah Coleman",
+       "pos": "RB",
+       "slot": "RB/WR/TE",
+       "pts": 16.0,
+       "proj": 17.31,
+       "injury": null
+      },
+      {
+       "name": "Evan McPherson",
+       "pos": "K",
+       "slot": "K",
+       "pts": 10.0,
+       "proj": 8.77,
+       "injury": null
+      },
+      {
+       "name": "AJ Barner",
+       "pos": "TE",
+       "slot": "TE",
+       "pts": 6.5,
+       "proj": 6.76,
+       "injury": null
+      },
+      {
+       "name": "Matthew Golden",
+       "pos": "WR",
+       "slot": "WR",
+       "pts": 6.0,
+       "proj": 15.34,
+       "injury": null
+      },
+      {
+       "name": "Jacory Croskey-Merritt",
+       "pos": "RB",
+       "slot": "RB",
+       "pts": 1.0,
+       "proj": 12.32,
+       "injury": null
+      }
+     ],
+     "bench": [
+      {
+       "name": "Saquon Barkley",
+       "pos": "RB",
+       "slot": "BE",
+       "pts": 5.0,
+       "proj": 6.55,
+       "injury": "QUESTIONABLE"
+      },
+      {
+       "name": "Jakobi Meyers",
+       "pos": "WR",
+       "slot": "BE",
+       "pts": 1.0,
+       "proj": 7.41,
+       "injury": null
+      },
+      {
+       "name": "A.J. Brown",
+       "pos": "WR",
+       "slot": "BE",
+       "pts": 0.0,
+       "proj": 0.0,
+       "injury": "INJURY_RESERVE"
+      }
+     ],
+     "ir": [
+      {
+       "name": "Colston Loveland",
+       "pos": "TE",
+       "slot": "IR",
+       "pts": 0.0,
+       "proj": 0.0,
+       "injury": "QUESTIONABLE"
+      }
+     ],
+     "bench_pts": 6.0
+    },
+    "away": {
+     "team_id": "22",
+     "score": 124.4,
+     "projected": 16.52,
+     "top_starter": {
+      "name": "Charlie Smyth",
+      "pos": "K",
+      "slot": "K",
+      "pts": 8.0,
+      "proj": 6.77,
+      "injury": null
      },
-     "away": {
-      "team_id": "22",
-      "score": 124.4,
-      "projected": 16.52,
-      "top_starter": {
+     "starters": [
+      {
        "name": "Charlie Smyth",
        "pos": "K",
        "slot": "K",
@@ -25011,116 +25126,117 @@
        "proj": 6.77,
        "injury": null
       },
-      "starters": [
-       {
-        "name": "Charlie Smyth",
-        "pos": "K",
-        "slot": "K",
-        "pts": 8.0,
-        "proj": 6.77,
-        "injury": null
-       },
-       {
-        "name": "Dolphins D/ST",
-        "pos": "D/ST",
-        "slot": "D/ST",
-        "pts": 7.3,
-        "proj": 9.75,
-        "injury": null
-       },
-       {
-        "name": "Adrian Martinez",
-        "pos": "QB",
-        "slot": "QB",
-        "pts": 0.0,
-        "proj": 0.0,
-        "injury": null
-       },
-       {
-        "name": "Ulysses Bentley IV",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 0.0,
-        "proj": 0.0,
-        "injury": null
-       },
-       {
-        "name": "Jacardia Wright",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 0.0,
-        "proj": 0.0,
-        "injury": null
-       },
-       {
-        "name": "Amar Johnson",
-        "pos": "RB",
-        "slot": "RB/WR/TE",
-        "pts": 0.0,
-        "proj": 0.0,
-        "injury": null
-       },
-       {
-        "name": "Emmanuel Henderson Jr.",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 0.0,
-        "proj": 0.0,
-        "injury": null
-       },
-       {
-        "name": "Anthony Smith",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 0.0,
-        "proj": 0.0,
-        "injury": null
-       },
-       {
-        "name": "Michael Trigg",
-        "pos": "TE",
-        "slot": "TE",
-        "pts": 0.0,
-        "proj": 0.0,
-        "injury": null
-       }
-      ],
-      "bench": [
-       {
-        "name": "Philip Rivers",
-        "pos": "QB",
-        "slot": "BE",
-        "pts": 0.0,
-        "proj": 0.0,
-        "injury": null
-       },
-       {
-        "name": "Zavier Scott",
-        "pos": "RB",
-        "slot": "BE",
-        "pts": 0.0,
-        "proj": 0.0,
-        "injury": "INJURY_RESERVE"
-       },
-       {
-        "name": "Lewis Bond",
-        "pos": "WR",
-        "slot": "BE",
-        "pts": 0.0,
-        "proj": 0.0,
-        "injury": null
-       }
-      ],
-      "ir": [],
-      "bench_pts": 0.0
-     }
-    },
-    {
-     "home": {
-      "team_id": "21",
-      "score": 87.2,
-      "projected": 101.0,
-      "top_starter": {
+      {
+       "name": "Dolphins D/ST",
+       "pos": "D/ST",
+       "slot": "D/ST",
+       "pts": 7.3,
+       "proj": 9.75,
+       "injury": null
+      },
+      {
+       "name": "Adrian Martinez",
+       "pos": "QB",
+       "slot": "QB",
+       "pts": 0.0,
+       "proj": 0.0,
+       "injury": null
+      },
+      {
+       "name": "Ulysses Bentley IV",
+       "pos": "RB",
+       "slot": "RB",
+       "pts": 0.0,
+       "proj": 0.0,
+       "injury": null
+      },
+      {
+       "name": "Jacardia Wright",
+       "pos": "RB",
+       "slot": "RB",
+       "pts": 0.0,
+       "proj": 0.0,
+       "injury": null
+      },
+      {
+       "name": "Amar Johnson",
+       "pos": "RB",
+       "slot": "RB/WR/TE",
+       "pts": 0.0,
+       "proj": 0.0,
+       "injury": null
+      },
+      {
+       "name": "Emmanuel Henderson Jr.",
+       "pos": "WR",
+       "slot": "WR",
+       "pts": 0.0,
+       "proj": 0.0,
+       "injury": null
+      },
+      {
+       "name": "Anthony Smith",
+       "pos": "WR",
+       "slot": "WR",
+       "pts": 0.0,
+       "proj": 0.0,
+       "injury": null
+      },
+      {
+       "name": "Michael Trigg",
+       "pos": "TE",
+       "slot": "TE",
+       "pts": 0.0,
+       "proj": 0.0,
+       "injury": null
+      }
+     ],
+     "bench": [
+      {
+       "name": "Philip Rivers",
+       "pos": "QB",
+       "slot": "BE",
+       "pts": 0.0,
+       "proj": 0.0,
+       "injury": null
+      },
+      {
+       "name": "Zavier Scott",
+       "pos": "RB",
+       "slot": "BE",
+       "pts": 0.0,
+       "proj": 0.0,
+       "injury": "INJURY_RESERVE"
+      },
+      {
+       "name": "Lewis Bond",
+       "pos": "WR",
+       "slot": "BE",
+       "pts": 0.0,
+       "proj": 0.0,
+       "injury": null
+      }
+     ],
+     "ir": [],
+     "bench_pts": 0.0
+    }
+   },
+   {
+    "bracket": "LOSERS_CONSOLATION_LADDER",
+    "home": {
+     "team_id": "21",
+     "score": 87.2,
+     "projected": 101.0,
+     "top_starter": {
+      "name": "Ashton Jeanty",
+      "pos": "RB",
+      "slot": "RB",
+      "pts": 19.0,
+      "proj": 11.49,
+      "injury": null
+     },
+     "starters": [
+      {
        "name": "Ashton Jeanty",
        "pos": "RB",
        "slot": "RB",
@@ -25128,123 +25244,123 @@
        "proj": 11.49,
        "injury": null
       },
-      "starters": [
-       {
-        "name": "Ashton Jeanty",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 19.0,
-        "proj": 11.49,
-        "injury": null
-       },
-       {
-        "name": "Anthony Richardson Sr.",
-        "pos": "QB",
-        "slot": "QB",
-        "pts": 15.8,
-        "proj": 21.16,
-        "injury": null
-       },
-       {
-        "name": "Broncos D/ST",
-        "pos": "D/ST",
-        "slot": "D/ST",
-        "pts": 13.4,
-        "proj": 13.83,
-        "injury": null
-       },
-       {
-        "name": "Marvin Harrison Jr.",
-        "pos": "WR",
-        "slot": "RB/WR/TE",
-        "pts": 13.0,
-        "proj": 7.47,
-        "injury": null
-       },
-       {
-        "name": "Tyler Warren",
-        "pos": "TE",
-        "slot": "TE",
-        "pts": 8.0,
-        "proj": 7.67,
-        "injury": null
-       },
-       {
-        "name": "Zach Charbonnet",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 7.5,
-        "proj": 18.36,
-        "injury": "QUESTIONABLE"
-       },
-       {
-        "name": "Zay Flowers",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 7.0,
-        "proj": 10.36,
-        "injury": null
-       },
-       {
-        "name": "Jalen Coker",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 3.5,
-        "proj": 10.66,
-        "injury": null
-       },
-       {
-        "name": "Chris Boswell",
-        "pos": "K",
-        "slot": "K",
-        "pts": 0.0,
-        "proj": 0.0,
-        "injury": "QUESTIONABLE"
-       }
-      ],
-      "bench": [
-       {
-        "name": "Kaelon Black",
-        "pos": "RB",
-        "slot": "BE",
-        "pts": 10.0,
-        "proj": 5.05,
-        "injury": null
-       },
-       {
-        "name": "Woody Marks",
-        "pos": "RB",
-        "slot": "BE",
-        "pts": 1.5,
-        "proj": 6.65,
-        "injury": null
-       },
-       {
-        "name": "Malachi Fields",
-        "pos": "WR",
-        "slot": "BE",
-        "pts": 1.5,
-        "proj": 7.61,
-        "injury": null
-       }
-      ],
-      "ir": [
-       {
-        "name": "Trevor Lawrence",
-        "pos": "QB",
-        "slot": "IR",
-        "pts": 0.0,
-        "proj": 0.0,
-        "injury": "QUESTIONABLE"
-       }
-      ],
-      "bench_pts": 13.0
+      {
+       "name": "Anthony Richardson Sr.",
+       "pos": "QB",
+       "slot": "QB",
+       "pts": 15.8,
+       "proj": 21.16,
+       "injury": null
+      },
+      {
+       "name": "Broncos D/ST",
+       "pos": "D/ST",
+       "slot": "D/ST",
+       "pts": 13.4,
+       "proj": 13.83,
+       "injury": null
+      },
+      {
+       "name": "Marvin Harrison Jr.",
+       "pos": "WR",
+       "slot": "RB/WR/TE",
+       "pts": 13.0,
+       "proj": 7.47,
+       "injury": null
+      },
+      {
+       "name": "Tyler Warren",
+       "pos": "TE",
+       "slot": "TE",
+       "pts": 8.0,
+       "proj": 7.67,
+       "injury": null
+      },
+      {
+       "name": "Zach Charbonnet",
+       "pos": "RB",
+       "slot": "RB",
+       "pts": 7.5,
+       "proj": 18.36,
+       "injury": "QUESTIONABLE"
+      },
+      {
+       "name": "Zay Flowers",
+       "pos": "WR",
+       "slot": "WR",
+       "pts": 7.0,
+       "proj": 10.36,
+       "injury": null
+      },
+      {
+       "name": "Jalen Coker",
+       "pos": "WR",
+       "slot": "WR",
+       "pts": 3.5,
+       "proj": 10.66,
+       "injury": null
+      },
+      {
+       "name": "Chris Boswell",
+       "pos": "K",
+       "slot": "K",
+       "pts": 0.0,
+       "proj": 0.0,
+       "injury": "QUESTIONABLE"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Kaelon Black",
+       "pos": "RB",
+       "slot": "BE",
+       "pts": 10.0,
+       "proj": 5.05,
+       "injury": null
+      },
+      {
+       "name": "Woody Marks",
+       "pos": "RB",
+       "slot": "BE",
+       "pts": 1.5,
+       "proj": 6.65,
+       "injury": null
+      },
+      {
+       "name": "Malachi Fields",
+       "pos": "WR",
+       "slot": "BE",
+       "pts": 1.5,
+       "proj": 7.61,
+       "injury": null
+      }
+     ],
+     "ir": [
+      {
+       "name": "Trevor Lawrence",
+       "pos": "QB",
+       "slot": "IR",
+       "pts": 0.0,
+       "proj": 0.0,
+       "injury": "QUESTIONABLE"
+      }
+     ],
+     "bench_pts": 13.0
+    },
+    "away": {
+     "team_id": "6",
+     "score": 104.9,
+     "projected": 104.34,
+     "top_starter": {
+      "name": "Jaguars D/ST",
+      "pos": "D/ST",
+      "slot": "D/ST",
+      "pts": 20.3,
+      "proj": 12.58,
+      "injury": null
      },
-     "away": {
-      "team_id": "6",
-      "score": 104.9,
-      "projected": 104.34,
-      "top_starter": {
+     "starters": [
+      {
        "name": "Jaguars D/ST",
        "pos": "D/ST",
        "slot": "D/ST",
@@ -25252,256 +25368,285 @@
        "proj": 12.58,
        "injury": null
       },
-      "starters": [
-       {
-        "name": "Jaguars D/ST",
-        "pos": "D/ST",
-        "slot": "D/ST",
-        "pts": 20.3,
-        "proj": 12.58,
-        "injury": null
-       },
-       {
-        "name": "Justin Jefferson",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 15.0,
-        "proj": 16.46,
-        "injury": null
-       },
-       {
-        "name": "Rhamondre Stevenson",
-        "pos": "RB",
-        "slot": "RB/WR/TE",
-        "pts": 15.0,
-        "proj": 10.93,
-        "injury": null
-       },
-       {
-        "name": "Jayden Daniels",
-        "pos": "QB",
-        "slot": "QB",
-        "pts": 14.6,
-        "proj": 20.52,
-        "injury": null
-       },
-       {
-        "name": "Cam Little",
-        "pos": "K",
-        "slot": "K",
-        "pts": 13.0,
-        "proj": 9.75,
-        "injury": null
-       },
-       {
-        "name": "Travis Etienne Jr.",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 12.5,
-        "proj": 10.86,
-        "injury": null
-       },
-       {
-        "name": "Nico Collins",
-        "pos": "WR",
-        "slot": "WR",
-        "pts": 5.5,
-        "proj": 9.55,
-        "injury": null
-       },
-       {
-        "name": "Sam LaPorta",
-        "pos": "TE",
-        "slot": "TE",
-        "pts": 4.5,
-        "proj": 7.52,
-        "injury": null
-       },
-       {
-        "name": "Rico Dowdle",
-        "pos": "RB",
-        "slot": "RB",
-        "pts": 4.5,
-        "proj": 6.17,
-        "injury": null
-       }
-      ],
-      "bench": [
-       {
-        "name": "Pat Bryant",
-        "pos": "WR",
-        "slot": "BE",
-        "pts": 18.5,
-        "proj": 9.07,
-        "injury": null
-       },
-       {
-        "name": "Rachaad White",
-        "pos": "RB",
-        "slot": "BE",
-        "pts": 4.0,
-        "proj": 2.3,
-        "injury": null
-       },
-       {
-        "name": "Ollie Gordon II",
-        "pos": "RB",
-        "slot": "BE",
-        "pts": 0.0,
-        "proj": 0.0,
-        "injury": "QUESTIONABLE"
-       }
-      ],
-      "ir": [],
-      "bench_pts": 22.5
-     }
+      {
+       "name": "Justin Jefferson",
+       "pos": "WR",
+       "slot": "WR",
+       "pts": 15.0,
+       "proj": 16.46,
+       "injury": null
+      },
+      {
+       "name": "Rhamondre Stevenson",
+       "pos": "RB",
+       "slot": "RB/WR/TE",
+       "pts": 15.0,
+       "proj": 10.93,
+       "injury": null
+      },
+      {
+       "name": "Jayden Daniels",
+       "pos": "QB",
+       "slot": "QB",
+       "pts": 14.6,
+       "proj": 20.52,
+       "injury": null
+      },
+      {
+       "name": "Cam Little",
+       "pos": "K",
+       "slot": "K",
+       "pts": 13.0,
+       "proj": 9.75,
+       "injury": null
+      },
+      {
+       "name": "Travis Etienne Jr.",
+       "pos": "RB",
+       "slot": "RB",
+       "pts": 12.5,
+       "proj": 10.86,
+       "injury": null
+      },
+      {
+       "name": "Nico Collins",
+       "pos": "WR",
+       "slot": "WR",
+       "pts": 5.5,
+       "proj": 9.55,
+       "injury": null
+      },
+      {
+       "name": "Sam LaPorta",
+       "pos": "TE",
+       "slot": "TE",
+       "pts": 4.5,
+       "proj": 7.52,
+       "injury": null
+      },
+      {
+       "name": "Rico Dowdle",
+       "pos": "RB",
+       "slot": "RB",
+       "pts": 4.5,
+       "proj": 6.17,
+       "injury": null
+      }
+     ],
+     "bench": [
+      {
+       "name": "Pat Bryant",
+       "pos": "WR",
+       "slot": "BE",
+       "pts": 18.5,
+       "proj": 9.07,
+       "injury": null
+      },
+      {
+       "name": "Rachaad White",
+       "pos": "RB",
+       "slot": "BE",
+       "pts": 4.0,
+       "proj": 2.3,
+       "injury": null
+      },
+      {
+       "name": "Ollie Gordon II",
+       "pos": "RB",
+       "slot": "BE",
+       "pts": 0.0,
+       "proj": 0.0,
+       "injury": "QUESTIONABLE"
+      }
+     ],
+     "ir": [],
+     "bench_pts": 22.5
     }
-   ]
-  },
-  "upcoming": []
+   }
+  ]
  },
  "copy": {
-  "dek": "The schedule for the next slate hasn't posted, so we're stuck guessing, but the board is clear: Andy and Paul sit on top, and six teams are holding playoff spots.",
-  "preview_headline": "Calm Before the Bracket",
+  "dek": "The bracket is here: #1 Andy and #2 Paul get to put their feet up, four 8-6 teams have to fight for a seat next to them, and downstairs the race nobody wants to win is officially open.",
+  "preview_headline": "Win Or Go Consolation",
   "preview_intro": [
-   "There are no upcoming matchups in the data this week, so no spreads, no projections and no Game of the Week. Here's what we do have. Andy (11-3) and Paul (10-4) are the class of the league. Costa, Greg, Dan and Reid all sit at 8-6 and hold the last four playoff spots. Nick and George are 7-7 and knocking on the door.",
-   "Everyone else is on the long-shot list, from Joe, Tex and Eamonn at 6-8 down to Ian at 3-11. Once matchups are posted, this is where we'd tee them up. For now, last week's results and the standings will have to do."
+   "Fourteen weeks of lineup agonizing have boiled down to this. Andy (11-3) and Paul (10-4) have byes, which leaves #3 Costa to face #6 Reid and #4 Greg to face #5 Dan. All four are 8-6, so nobody gets to claim they're clearly better. They will anyway.",
+   "Meanwhile, the Toilet Bowl has begun. The rules are simple: win and you're safe from last place, lose and you stay in the running. Nick, who outscored three playoff teams this season and still missed, gets to find out how that feels in a bathroom. To the matchups."
   ],
-  "game_of_week": null,
-  "upcoming": [],
-  "power": "Paul is the best team in the league by all-play at 121-47, and his 133.26 average is the highest around. Andy is 11-3 on a 111-57 all-play mark, and at +1.8 he's the luckiest team in the league. Joe is the biggest hard-luck case. He's 6-8 but third in the power rankings at 109-69, and his -2.6 luck is the worst going. Nick (-1.2) is also better than his 7-7 record. George is 7-7 with a 69-109 all-play mark and +1.6 luck, so that record looks fragile.",
-  "injury_spotlight": "Costa's Training Room has plenty of traffic. Deebo Samuel Sr. (11.55 projected) and Carnell Tate (13.73) are both questionable starters at WR. Kicker Drew Stevens is listed on injured reserve but still counts as a starter, with 10.83 projected. Bucky Irving (RB) is questionable and parked in the IR slot with a 0.0 projection. No starter is projected at zero, but Costa's lineup needs good news on both receivers. A thin WR room would be a problem for a team that just edged Reid by 5.0.",
-  "playoffs": "Six spots are in play. Andy (11-3), Paul (10-4), Costa, Greg, Dan and Reid (all 8-6) currently hold them. Nick and George are knocking at 7-7. Joe, Tex and Eamonn (6-8), Medvene (5-9) and Ian (3-11) are long shots, and nobody is in miracle territory. The four-way 8-6 pile-up is where the pressure sits. Reid has lost three straight and Greg has lost two, so the cushion is thin.",
-  "recap_headline": "Joe Cashes the Check",
-  "recap": [
-   "Joe took Top Dog with 144.8 and beat The Median's 124.4, led by 33.2 from Josh Allen. Greg had the week's biggest blowout, beating Dan 128.6 to 94.5, with Tetairoa McMillan putting up a league-best 35.5.",
-   "The closest game was Costa's 129.4 to 124.4 win over Reid, who had Jahmyr Gibbs at 31.5 and still lost. Medvene won with only 104.9 against George's week-low 87.2. Nick beat Ian 128.4 to 99.7 even though Bryce Young scored 35.0 for Ian. Eamonn beat Tex 116.0 to 90.4."
-  ],
-  "results": [
+  "game_of_week": {
+   "home_id": "1",
+   "away_id": "7",
+   "blurb": "#4 Greg against #5 Dan is the closest thing to a coin flip in the title bracket, with Greg favored 113.41 to 105.34. Greg arrives on a two-game skid, and Dan is waiting on Bijan Robinson and Drake London, both questionable. One of these 8-6 seasons becomes a title run, and the other becomes a Consolation appearance."
+  },
+  "upcoming": [
    {
     "home_id": "1",
     "away_id": "7",
-    "blurb": "Greg won 128.6 to 94.5, the week's biggest blowout. Tetairoa McMillan's 35.5 was the top individual score, against a 12.55 projection. Dan's best was Matthew Stafford at 20.0."
+    "blurb": "Greg is projected for 113.41 to Dan's 105.34 in the 4-5 game. Dan's questionable tags on Bijan Robinson and Drake London are the whole story, especially after London just went for 23. Refresh those injury reports, Dan."
    },
    {
     "home_id": "13",
     "away_id": "12",
-    "blurb": "Costa survived 129.4 to 124.4. Jordan Love had 29.2, and Reid's Jahmyr Gibbs had 31.5, which wasn't enough. Reid has now lost three straight."
+    "blurb": "#3 Costa brings a three-game win streak and a 126.67 projection against #6 Reid, who brings a three-game losing streak and 115.25. Costa has Deebo Samuel and Carnell Tate questionable plus an injured-reserve kicker in the lineup, while Reid is sweating Mike Evans. Momentum says Costa; chaos says check back Sunday."
    },
    {
     "home_id": "14",
     "away_id": "9",
-    "blurb": "Nick won 128.4 to 99.7 behind Caleb Williams' 33.7. Ian got 35.0 from Bryce Young and little else."
+    "blurb": "Nick is favored 111.57 to 103.64 over Ian, with Josh Jacobs and DeVonta Smith both questionable. A win gets Nick safely out of a place he has no business being. Ian, at 3-11, needs this one to stop the conversation before it starts."
    },
    {
     "home_id": "18",
     "away_id": "4",
-    "blurb": "Eamonn won 116.0 to 90.4, helped by DJ Moore's 28.0. Tex got 24.5 from Khalil Shakir and not much else."
+    "blurb": "Eamonn rides a two-game win streak into a battle of 6-8s, projected at 107.75 to Tex's 99.05. Amon-Ra St. Brown is questionable, which matters after he led Eamonn with 21 last week. The winner is safe, and the loser stays on last-place watch."
    },
    {
     "home_id": "20",
     "away_id": "22",
-    "blurb": "Joe beat The Median 144.8 to 124.4 and took the week's top score. Josh Allen supplied 33.2 of it."
+    "blurb": "Joe just hung 164.5 and is projected for 123.91 against The Median, with no injured starters. A win makes him safe. Losing to a statistical concept would keep him alive for last, and the group chat would never let it go."
    },
    {
     "home_id": "21",
     "away_id": "6",
-    "blurb": "Medvene won with 104.9 against George's 87.2, the week's low. The Jaguars D/ST scored 20.3 for Medvene, and Ashton Jeanty's 19.0 led George."
+    "blurb": "Medvene is a slight favorite, 104.34 to George's 101.0. George has lost three straight and has Zach Charbonnet and Chris Boswell questionable. Somebody gets to exhale, and somebody gets to keep worrying."
+   }
+  ],
+  "power": "Paul tops the all-play rankings at 121-47 with 133.26 points a week, so #2 seed or not, he's the team to fear. Andy is the luckiest manager in the league (+1.8), though 111-57 in all-play says he's still very good. Joe is the unluckiest (-2.2): third in power, 6-8 in real life, and playing for plumbing instead of a title.",
+  "injury_spotlight": "Costa's Training Room is crowded right as the games start to matter. Deebo Samuel (projected 11.55) and Carnell Tate (13.73) are both questionable, and kicker Drew Stevens is on injured reserve but still sitting in the starting lineup with a 10.83 projection, so please fix that before kickoff. Bucky Irving is stashed on IR, also listed as questionable and projected for zero. Costa is still favored over Reid by about 11, but a couple of late scratches could turn that cushion into a whoopee cushion.",
+  "playoffs": "Title bracket: #1 Andy and #2 Paul have byes, #3 Costa plays #6 Reid, and #4 Greg plays #5 Dan. Nick and George finished 7-7, one game short, and now head to the Toilet Bowl with Joe, Tex, Eamonn, Medvene and Ian. In that bracket, every win is an escape hatch from last place and every loss keeps the dread alive. The Median can't finish last, which is the most privileged thing about it.",
+  "recap_headline": "The Field Is Set",
+  "recap": [
+   "Joe closed the regular season with a 164.5-point demolition of Ian, powered by 40 from Chuba Hubbard. It was magnificent, and it left him at 6-8 and outside the bracket. Paul also flexed with 149.1, including 42.5 from Jaxon Smith-Njigba.",
+   "Nick beat Greg by 42.6 and still missed out at 7-7. George lost to The Median by six tenths of a point to finish a game back. Reid scored 77.2 and made the playoffs anyway, which is the kind of entrance you don't rehearse."
+  ],
+  "results": [
+   {
+    "home_id": "7",
+    "away_id": "17",
+    "blurb": "Andy edged Dan 110.9 to 102.5 for a sixth straight win. Drake London's 23 for Dan wasn't quite enough."
+   },
+   {
+    "home_id": "11",
+    "away_id": "6",
+    "blurb": "Paul flattened Medvene 149.1 to 91.5. Jaxon Smith-Njigba scored 42.5, and Medvene's best player was the Jaguars defense."
+   },
+   {
+    "home_id": "21",
+    "away_id": "22",
+    "blurb": "The Median 102.3, George 101.7. Losing to the middle by 0.6 is a very specific kind of pain."
+   },
+   {
+    "home_id": "18",
+    "away_id": "12",
+    "blurb": "Eamonn handled Reid 112.8 to 77.2 behind 21 from Amon-Ra St. Brown. Reid's playoff tune-up sounded like a dropped drum kit."
+   },
+   {
+    "home_id": "9",
+    "away_id": "20",
+    "blurb": "Joe 164.5, Ian 70.9. Chuba Hubbard alone put up 40, and the rest was cleanup."
+   },
+   {
+    "home_id": "14",
+    "away_id": "1",
+    "blurb": "Nick rolled Greg 144.9 to 102.3, with Jameson Williams delivering 30. Jared Goff's 29 kept Greg from having nothing to show for it."
+   },
+   {
+    "home_id": "4",
+    "away_id": "13",
+    "blurb": "Costa beat Tex 96.6 to 83.7 in a game neither side will frame. Carnell Tate's 21 did the heavy lifting."
    }
   ],
   "teams": [
    {
     "team_id": "17",
-    "blurb": "11-3 with a W6 streak and the league's best record. The all-play mark (111-57) says he's good, though a little lucky."
+    "blurb": "Andy went 11-3, is riding six straight wins and earned the #1 seed. The luck numbers say he's had help; the bye says he doesn't care."
    },
    {
     "team_id": "11",
-    "blurb": "10-4 and first in points scored at 1865.7. He's the best team on paper and the one nobody wants to face."
+    "blurb": "Paul leads the league in points (1865.7) and all-play (121-47). The #2 seed may be the scariest team in the bracket."
    },
    {
     "team_id": "13",
-    "blurb": "8-6 and on a W3 streak. He holds a playoff spot, but the questionable receivers need watching."
+    "blurb": "Costa is the #3 seed at 8-6 and has won three straight. The roster is hot, if not entirely healthy."
    },
    {
     "team_id": "1",
-    "blurb": "8-6 after a 128.6 week. He's 9-2 against the median, so his scoring has been solid even with the L2 streak."
+    "blurb": "Greg takes the #4 seed at 8-6 despite dropping his last two. There's no better time to remember how to score 167."
    },
    {
     "team_id": "7",
-    "blurb": "8-6, but only 6-8 against the median. The 94.5 last week fits that pattern, and he's lucky to still be in the top six."
+    "blurb": "Dan is the #5 seed at 8-6 after opening the year with a lot more firepower than he's shown lately. His two questionable stars could decide everything."
    },
    {
     "team_id": "12",
-    "blurb": "8-6 but on a three-game skid. A 124.4 losing score was the heartbreaker, and the record is sliding faster than the scoring."
+    "blurb": "Reid grabbed the #6 seed at 8-6 while losing his last three. He's in, and nobody has to ask how."
    },
    {
     "team_id": "14",
-    "blurb": "7-7 but 104-73 in all-play, so he's better than the record. A W1 streak has him knocking on the door."
+    "blurb": "Nick went 7-7 with 1656.1 points and the #4 power rank. That's a playoff-quality team stuck in the wrong bathroom."
    },
    {
     "team_id": "21",
-    "blurb": "7-7 but with 69-109 all-play and a 3-10 mark against the median. He's lost three straight and had the week-low score."
+    "blurb": "George opened with 160.4, followed it with 60.2, and kept us guessing on the way to 7-7. Three straight losses closed the door."
    },
    {
     "team_id": "20",
-    "blurb": "6-8 and 9-6 against the median, which is the cruelest split in the league. He's on a W2 streak and scored 144.8 for Top Dog."
+    "blurb": "Joe is 6-8 with the second-most points among non-bye teams and then some: 1663.3 is behind only Paul and Andy. The schedule owes him an apology."
    },
    {
     "team_id": "4",
-    "blurb": "6-8 with a 90.4 last week. He's a long shot with an average of 103.15."
+    "blurb": "Tex finished 6-8 and ninth in power. There were a couple of 130-point flashes, just not enough of them."
    },
    {
     "team_id": "18",
-    "blurb": "6-8 and on a W2 streak. He left Jordan Addison's 19.5 on the bench, so he had to win with the wrong starter."
+    "blurb": "Eamonn is 6-8 with two straight wins and a 164.6 ceiling on the r\u00e9sum\u00e9. He's peaking just in time to avoid disaster."
    },
    {
     "team_id": "6",
-    "blurb": "5-9, but he won with 104.9 last week. His record is a long way from a playoff spot."
+    "blurb": "Medvene went 5-9, with highs like 152.4 and lows like 65.9. The Hammer has been swinging, just not always at the nail."
    },
    {
     "team_id": "9",
-    "blurb": "3-11 and last in the power rankings at 47-131. Bryce Young's 35.0 was the one bright spot."
+    "blurb": "Ian is 3-11 and last in power, yet owns a 179.5-point week. The talent for chaos is undeniable."
    }
   ],
   "awards": [
    {
     "key": "top_dog",
-    "quip": "Joe took the weekly payout with 144.8, and Josh Allen's 33.2 did a lot of the work."
+    "quip": "Joe's 164.5 was the week's best, a fireworks show held just after the party ended."
    },
    {
     "key": "basement",
-    "quip": "George's 87.2 was the week's low, and Ashton Jeanty's 19.0 was the best he could manage."
+    "quip": "Ian's 70.9 is not the momentum you want heading into a bracket about last place."
    },
    {
     "key": "blowout",
-    "quip": "Greg beat Dan by 34.1, with Tetairoa McMillan doing most of the damage."
+    "quip": "Joe won by 93.6, which is less a margin than a second entire team."
    },
    {
     "key": "nail_biter",
-    "quip": "Costa held off Reid by 5.0, which makes for a tight week at the 8-6 pile-up."
+    "quip": "Andy survived Dan by 8.4 and strolled into his bye."
    },
    {
     "key": "robbery",
-    "quip": "Medvene won with just 104.9, which is about as cheap as a win gets."
+    "quip": "Costa won with 96.6 and left the scene before anyone could ask questions."
    },
    {
     "key": "heartbreaker",
-    "quip": "Reid scored 124.4 and still lost, with Gibbs putting up 31.5 for nothing."
+    "quip": "Dan scored 102.5 and took the loss, so here's hoping he got the bad luck out of the way."
    },
    {
     "key": "mvp",
-    "quip": "Tetairoa McMillan scored 35.5 for Greg against a 12.55 projection."
+    "quip": "Jaxon Smith-Njigba's 42.5 reminded everyone why Paul's team is named what it is."
    },
    {
     "key": "bench_blunder",
-    "quip": "Eamonn started Ladd McConkey (2.5) over Jordan Addison (19.5), a 17.0-point mistake."
+    "quip": "Ian started Joe Milton III for 1.4 while Bryce Young put up 34.2 from the couch."
    }
   ],
   "round_up": [
-   "State of the league: Andy and Paul are the two best teams by record and by all-play. Paul has the points (1865.7 scored), and Andy has the better record.",
-   "The middle is a traffic jam. Costa, Greg, Dan and Reid are all 8-6, with Nick and George one game back at 7-7. Dan and George are the ones the numbers say are overdue for a fall.",
-   "Trends: Joe (W2, 144.8) and Nick (W1) are hot and underrated, while Reid's three-game skid is the one to worry about. Costa's injury list could change his week.",
-   "What to watch: the next slate isn't posted yet. Check the matchups when they land, because the 8-6 and 7-7 teams all have something to play for."
+   "The top of the league is clear: Paul and Andy were a tier above on record, and both now get a week to watch everyone else sweat. Paul has the numbers, Andy has the streak.",
+   "The middle of the bracket is four 8-6 teams with very different moods. Costa is surging, Greg and Dan are wobbling, and Reid is arriving on three straight losses.",
+   "Injuries could swing both playoff games. Watch Bijan Robinson, Drake London, Deebo Samuel, Carnell Tate and Mike Evans, and someone please check on Costa's kicker.",
+   "Downstairs, Joe and Nick look far too good for the company they're keeping. That's no guarantee of safety, since one bad Sunday keeps anyone alive for last."
   ]
  },
  "spotlight_pin": null
